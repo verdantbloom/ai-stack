@@ -53,7 +53,8 @@ def drop_backlink(m):
     n = m["nodes"][0]; n["same_as"] = n["same_as"][1:]
 
 def plant_ambiguous(m):
-    a, b = m["nodes"][0], m["nodes"][1]
+    a = m["nodes"][0]
+    b = next(n for n in m["nodes"] if n["same_as"][0] != a["same_as"][0])   # a word on a DIFFERENT meter
     a["label"] = b["label"] = "Zzz planted word"
 
 rows = [
@@ -64,8 +65,10 @@ rows = [
     ("add an unknown field to a word", edit(VENDOR, lambda m: first_word(m).update(note="x")), False),
     ("drop one word from a vendor map", edit(VENDOR, lambda m: m["nodes"].pop()), False),
     ("edit the pinned SUMO term list", lambda d: open(os.path.join(d, ms.TERMS), "a").write("Unicorn\n"), False),
-    ("one-sided link (meter forgets a word)", edit("ai-stack", drop_backlink), False),
-    ("plant one word on two meters (ambiguity must change)", edit(VENDOR, plant_ambiguous), False),
+    ("one-sided link (meter forgets a word) [links check]", edit("ai-stack", drop_backlink), False, links_ok),
+    ("plant one word on two meters [ambiguity check]", edit(VENDOR, plant_ambiguous), False, ambiguity_ok),
+    ("baseline, links check alone", lambda d: None, True, links_ok),
+    ("baseline, ambiguity check alone", lambda d: None, True, ambiguity_ok),
     ("rewrite index.json top_root", lambda d: (lambda p, j: json.dump({**j, "top_root": "0" * 64}, open(p, "w")))(
         os.path.join(d, "index.json"), json.load(open(os.path.join(d, "index.json")))), False),
 ]
@@ -79,10 +82,11 @@ def sandbox():
     return d
 
 ok_all = True
-for name, sab, want in rows:
+for row in rows:
+    name, sab, want = row[:3]; check = row[3] if len(row) > 3 else all_green
     d = sandbox()
     try:
-        sab(d); got = all_green(d)
+        sab(d); got = check(d)
     finally:
         shutil.rmtree(d)
     good = got == want; ok_all &= good
