@@ -1,0 +1,37 @@
+{
+  "owner": "milvus-io",
+  "nodes": [
+    {
+      "id": "gb-month-gb-day-of-files-or-vectors--gb-month",
+      "label": "GB-month",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'GB-month / GB-day of files or vectors'",
+      "attribution": "group",
+      "products": [
+        "milvus"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-month-gb-day-of-files-or-vectors"
+      ],
+      "salt": "a8fc4f4e40c6d40db8500e7007f3f098"
+    },
+    {
+      "id": "gb-month-gb-day-of-files-or-vectors--gib-month",
+      "label": "GiB-month",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'GB-month / GB-day of files or vectors'",
+      "attribution": "group",
+      "products": [
+        "milvus"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-month-gb-day-of-files-or-vectors"
+      ],
+      "salt": "980f7ede1027ac7ffd20c991bee94d0a"
+    }
+  ]
+}

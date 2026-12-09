@@ -1,0 +1,69 @@
+{
+  "owner": "snowflake",
+  "nodes": [
+    {
+      "id": "gb-month-gb-day-of-files-or-vectors--cortex-search",
+      "label": "Cortex Search",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'GB-month / GB-day of files or vectors'",
+      "attribution": "exact",
+      "products": [
+        "snowflake-cortex-agents"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-month-gb-day-of-files-or-vectors"
+      ],
+      "salt": "1a4a8bd6e021b6d8deecb174e0f26758"
+    },
+    {
+      "id": "platform-consumption-unit--ai-credits",
+      "label": "AI Credits",
+      "sumo": "CurrencyMeasure",
+      "content": "Word on the pricing page for the meter 'Platform consumption unit'",
+      "attribution": "exact",
+      "products": [
+        "snowflake-cortex-agents"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:platform-consumption-unit"
+      ],
+      "salt": "7c6bcb7447f5d15858c3c7f93dea9f0e"
+    },
+    {
+      "id": "tokens-repriced-in-a-platform-unit--ai-credits-per-1m-tokens",
+      "label": "AI Credits per 1M tokens",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Tokens repriced in a platform unit'",
+      "attribution": "exact",
+      "products": [
+        "snowflake-cortex-agents"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tokens-repriced-in-a-platform-unit"
+      ],
+      "salt": "dfbad2d8313d8fd3891be4d883f7021c"
+    },
+    {
+      "id": "tool-invocation--cortex-tools",
+      "label": "Cortex Tools",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Tool invocation'",
+      "attribution": "exact",
+      "products": [
+        "snowflake-cortex-agents"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tool-invocation"
+      ],
+      "salt": "a03ae1568e42a0b0899801a0fef4057c"
+    }
+  ]
+}

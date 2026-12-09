@@ -1,0 +1,22 @@
+{
+  "owner": "cognition",
+  "nodes": [
+    {
+      "id": "agent-compute-unit--acu",
+      "label": "ACU",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Agent compute unit'",
+      "attribution": "exact",
+      "products": [
+        "devin",
+        "windsurf"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:agent-compute-unit"
+      ],
+      "salt": "90b65620ebba5cc8e62a3b64e810f5ed"
+    }
+  ]
+}

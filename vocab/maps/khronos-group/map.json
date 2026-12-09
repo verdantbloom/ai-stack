@@ -1,0 +1,23 @@
+{
+  "owner": "khronos-group",
+  "nodes": [
+    {
+      "id": "standards-body-membership-and-conformance-fee--adopter-fee",
+      "label": "Adopter fee",
+      "sumo": "License",
+      "content": "Word on the pricing page for the meter 'Standards-body membership and conformance fee'",
+      "attribution": "exact",
+      "products": [
+        "opencl",
+        "spir-v",
+        "vulkan"
+      ],
+      "layer": "L12,L15",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:standards-body-membership-and-conformance-fee"
+      ],
+      "salt": "dfd4d4f901b15ba9a719f1bafc01b87c"
+    }
+  ]
+}

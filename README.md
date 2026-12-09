@@ -7,7 +7,7 @@
 > MARKETING, CALCULATED, UNVERIFIED). Check the source before relying on a claim; prices change often.
 > Corrections welcome as issues or pull requests. Method and agent prompts: [method/](method/). Licence: 0BSD.
 
-**Start here:** [Layers](#the-ai-stack-from-the-end-user-down-to-silicon) · [Pricing](pricing.md) ·
+**Start here:** [Vocabulary pilot](vocab/) · [Layers](#the-ai-stack-from-the-end-user-down-to-silicon) · [Pricing](pricing.md) ·
 [Meters glossary](meters-glossary.md) · [Managed agent platforms (L6)](layers/l6-managed-agent-platform.md) ·
 [About](about.md) · [Open work](TODO.md)
 

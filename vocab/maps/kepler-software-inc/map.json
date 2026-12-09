@@ -1,0 +1,21 @@
+{
+  "owner": "kepler-software-inc",
+  "nodes": [
+    {
+      "id": "tracing-volume--observability-events",
+      "label": "observability events",
+      "sumo": "DataTransfer",
+      "content": "Word on the pricing page for the meter 'Tracing volume'",
+      "attribution": "exact",
+      "products": [
+        "mastra"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tracing-volume"
+      ],
+      "salt": "9be20eaa0a89c50e4d17a26e6d081e94"
+    }
+  ]
+}

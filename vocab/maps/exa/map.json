@@ -1,0 +1,53 @@
+{
+  "owner": "exa",
+  "nodes": [
+    {
+      "id": "page--page",
+      "label": "page",
+      "sumo": "DataTransfer",
+      "content": "Word on the pricing page for the meter 'Page'",
+      "attribution": "exact",
+      "products": [
+        "exa"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:page"
+      ],
+      "salt": "fd4cf45f5b1a3b05615dcad21c050c61"
+    },
+    {
+      "id": "result-above-a-threshold--each-result-above-10",
+      "label": "each result above 10",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Result above a threshold'",
+      "attribution": "exact",
+      "products": [
+        "exa"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:result-above-a-threshold"
+      ],
+      "salt": "eca12dbc376c2f94ba46b1122b758136"
+    },
+    {
+      "id": "search-request--requests",
+      "label": "requests",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Search request'",
+      "attribution": "exact",
+      "products": [
+        "exa"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:search-request"
+      ],
+      "salt": "8e43a15c68101b0e0e1b34f25e2dc3fb"
+    }
+  ]
+}

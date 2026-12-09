@@ -1,0 +1,341 @@
+{
+  "owner": "microsoft",
+  "nodes": [
+    {
+      "id": "block-volume-gb-month--filesystem",
+      "label": "filesystem",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Block / volume GB-month'",
+      "attribution": "group",
+      "products": [
+        "azure-ai-foundry-models"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:block-volume-gb-month"
+      ],
+      "salt": "f467e94152914da8e9b69a3ca3088d96"
+    },
+    {
+      "id": "block-volume-gb-month--network-volume",
+      "label": "network volume",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Block / volume GB-month'",
+      "attribution": "group",
+      "products": [
+        "azure-ai-foundry-models"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:block-volume-gb-month"
+      ],
+      "salt": "743032ca29363b08548a3d1b8a3a2188"
+    },
+    {
+      "id": "block-volume-gb-month--volume-disk",
+      "label": "volume disk",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Block / volume GB-month'",
+      "attribution": "group",
+      "products": [
+        "azure-ai-foundry-models"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:block-volume-gb-month"
+      ],
+      "salt": "957afa3fc5f49604cc48af2503bcec4f"
+    },
+    {
+      "id": "block-volume-gb-month--volumes",
+      "label": "Volumes",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Block / volume GB-month'",
+      "attribution": "group",
+      "products": [
+        "azure-ai-foundry-models"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:block-volume-gb-month"
+      ],
+      "salt": "a2dfe10b34fc463e2d5513ab6d10fa74"
+    },
+    {
+      "id": "cache-read-token--cache-hit",
+      "label": "CACHE HIT",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "azure-ai-foundry-models"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "517a5b9c0682e59108e4b10288c458ab"
+    },
+    {
+      "id": "cache-read-token--cache-hits-and-refreshes",
+      "label": "Cache hits and refreshes",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "azure-ai-foundry-models"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "b58b397957f2697aa28ed18422847f1a"
+    },
+    {
+      "id": "cache-read-token--cached-input",
+      "label": "Cached input",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "azure-ai-foundry-models"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "f92ef8eb523aabd87e7434ebab8ea567"
+    },
+    {
+      "id": "cache-read-token--context-caching-price",
+      "label": "Context caching price",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "azure-ai-foundry-models"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "7eee85b9fb6f340c3fd34a79bdb0fdff"
+    },
+    {
+      "id": "cache-read-token--unknown",
+      "label": "(cached)",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "azure-ai-foundry-models"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "44c5efc55ece260f2908cc8431595459"
+    },
+    {
+      "id": "compute-commitment--up-to-60",
+      "label": "up to 60%",
+      "sumo": "Contract",
+      "content": "Word on the pricing page for the meter 'Compute commitment'",
+      "attribution": "exact",
+      "products": [
+        "azure-ai-foundry-models"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:compute-commitment"
+      ],
+      "salt": "cda64ab20b8c57e3ed7076bd045a80c3"
+    },
+    {
+      "id": "container-session--code-interpreter",
+      "label": "Code Interpreter",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Container session'",
+      "attribution": "exact",
+      "products": [
+        "azure-ai-foundry-agent-service"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:container-session"
+      ],
+      "salt": "d95ff85f8bffce224f54f3d2dad5325d"
+    },
+    {
+      "id": "gb-month-gb-day-of-files-or-vectors--file-search-storage",
+      "label": "File Search Storage",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'GB-month / GB-day of files or vectors'",
+      "attribution": "exact",
+      "products": [
+        "azure-ai-foundry-agent-service"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-month-gb-day-of-files-or-vectors"
+      ],
+      "salt": "21b7b8395501f52d0f65836214195348"
+    },
+    {
+      "id": "gpu-instance-hour--on-demand",
+      "label": "On-Demand",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU instance-hour'",
+      "attribution": "group",
+      "products": [
+        "azure-vms"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-instance-hour"
+      ],
+      "salt": "732f6e0ef262ae72ae6333843e638e50"
+    },
+    {
+      "id": "gpu-instance-hour--price-gpu-hr",
+      "label": "Price/GPU/hr",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU instance-hour'",
+      "attribution": "group",
+      "products": [
+        "azure-vms"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-instance-hour"
+      ],
+      "salt": "fdbf9fd3bccdd182fb44cf045219453e"
+    },
+    {
+      "id": "gpu-instance-hour--vm-hour",
+      "label": "VM hour",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU instance-hour'",
+      "attribution": "group",
+      "products": [
+        "azure-vms"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-instance-hour"
+      ],
+      "salt": "8380d2eb165f63a01f332682d4de02ab"
+    },
+    {
+      "id": "internet-egress--data-transfer-out",
+      "label": "Data Transfer Out",
+      "sumo": "DataTransfer",
+      "content": "Word on the pricing page for the meter 'Internet egress'",
+      "attribution": "exact",
+      "products": [
+        "azure-ai-foundry-models"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:internet-egress"
+      ],
+      "salt": "8cf8d1a90e68c8dab58ae00d5af5fc5e"
+    },
+    {
+      "id": "provisioned-model-capacity--ptu",
+      "label": "PTU",
+      "sumo": "Contract",
+      "content": "Word on the pricing page for the meter 'Provisioned model capacity'",
+      "attribution": "exact",
+      "products": [
+        "azure-ai-foundry-models"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:provisioned-model-capacity"
+      ],
+      "salt": "e64913e205e5c48090b56965bcdab48d"
+    },
+    {
+      "id": "search-request--web-search-custom-search",
+      "label": "Web Search / Custom Search",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Search request'",
+      "attribution": "exact",
+      "products": [
+        "azure-ai-foundry-agent-service"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:search-request"
+      ],
+      "salt": "2be35f52564e5a06eee70b67fc822077"
+    },
+    {
+      "id": "team-seat-month-with-a-minimum--granted-seat",
+      "label": "granted seat",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Team seat-month with a minimum'",
+      "attribution": "exact",
+      "products": [
+        "microsoft-365-copilot"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:team-seat-month-with-a-minimum"
+      ],
+      "salt": "6e816f2f0d4aec6e55f374ce04b7e615"
+    },
+    {
+      "id": "tokens-repriced-in-a-platform-unit--copilot-credit",
+      "label": "Copilot Credit",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Tokens repriced in a platform unit'",
+      "attribution": "exact",
+      "products": [
+        "copilot-studio"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tokens-repriced-in-a-platform-unit"
+      ],
+      "salt": "81e408ff4b0f4e986bf41c10c8d47bb1"
+    },
+    {
+      "id": "vcpu-hour-allocated--hosted-agents-vcpu",
+      "label": "Hosted agents vCPU (hour)",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'vCPU-hour, allocated'",
+      "attribution": "exact",
+      "products": [
+        "azure-ai-foundry-agent-service"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:vcpu-hour-allocated"
+      ],
+      "salt": "bc7cb8408c9bfe5faf59f2d2b8adb96c"
+    }
+  ]
+}

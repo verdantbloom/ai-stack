@@ -1,0 +1,21 @@
+{
+  "owner": "brave-software",
+  "nodes": [
+    {
+      "id": "search-request--requests",
+      "label": "requests",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Search request'",
+      "attribution": "exact",
+      "products": [
+        "brave-search-api"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:search-request"
+      ],
+      "salt": "9677c5d4edea15d0b2ad4a41fb15ef65"
+    }
+  ]
+}

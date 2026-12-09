@@ -1,0 +1,21 @@
+{
+  "owner": "ray-project",
+  "nodes": [
+    {
+      "id": "gpu-second--ac-hr",
+      "label": "AC /hr",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU-second (serverless)'",
+      "attribution": "exact",
+      "products": [
+        "ray-serve"
+      ],
+      "layer": "L8",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-second"
+      ],
+      "salt": "c69de55cdbd336591a867bf7570183e3"
+    }
+  ]
+}

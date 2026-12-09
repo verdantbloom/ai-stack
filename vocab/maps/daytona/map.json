@@ -1,0 +1,37 @@
+{
+  "owner": "daytona",
+  "nodes": [
+    {
+      "id": "gb-second-gb-hour-of-memory--gib-h",
+      "label": "GiB-h",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GB-second / GB-hour of memory'",
+      "attribution": "exact",
+      "products": [
+        "daytona"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-second-gb-hour-of-memory"
+      ],
+      "salt": "f750d4120e1f57f363d82d5540e3307a"
+    },
+    {
+      "id": "vcpu-hour-allocated--vcpu-h",
+      "label": "vCPU-h",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'vCPU-hour, allocated'",
+      "attribution": "exact",
+      "products": [
+        "daytona"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:vcpu-hour-allocated"
+      ],
+      "salt": "73a212a967798a7a7a031c68dacf4cee"
+    }
+  ]
+}

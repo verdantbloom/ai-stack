@@ -1,0 +1,70 @@
+{
+  "owner": "langchain",
+  "nodes": [
+    {
+      "id": "deployment-uptime--dedicated",
+      "label": "Dedicated",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Deployment uptime'",
+      "attribution": "exact",
+      "products": [
+        "langgraph-platform",
+        "langsmith"
+      ],
+      "layer": "L5,L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:deployment-uptime"
+      ],
+      "salt": "fb15f10f5d1ba73c5cb57114377e19e3"
+    },
+    {
+      "id": "trace-log-retention--base-trace",
+      "label": "base trace",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Trace / log retention'",
+      "attribution": "exact",
+      "products": [
+        "langsmith"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:trace-log-retention"
+      ],
+      "salt": "1df61fe57423124b8d721a280d7278c1"
+    },
+    {
+      "id": "trace-log-retention--extended-trace",
+      "label": "extended trace",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Trace / log retention'",
+      "attribution": "exact",
+      "products": [
+        "langsmith"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:trace-log-retention"
+      ],
+      "salt": "e27ea8e0c06f195af7f421d132e6eaa6"
+    },
+    {
+      "id": "vcpu-hour-allocated--runtime-vcpu",
+      "label": "Runtime vCPU",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'vCPU-hour, allocated'",
+      "attribution": "exact",
+      "products": [
+        "langgraph-platform"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:vcpu-hour-allocated"
+      ],
+      "salt": "73ae4189903faaea0cc3d0884806dc22"
+    }
+  ]
+}

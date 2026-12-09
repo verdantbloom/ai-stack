@@ -1,0 +1,37 @@
+{
+  "owner": "zep-ai",
+  "nodes": [
+    {
+      "id": "credit-per-operation--credits",
+      "label": "credits",
+      "sumo": "CurrencyMeasure",
+      "content": "Word on the pricing page for the meter 'Credit per operation'",
+      "attribution": "exact",
+      "products": [
+        "zep"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:credit-per-operation"
+      ],
+      "salt": "b5896efabc724cb1826195facbd26e48"
+    },
+    {
+      "id": "write-call--episode",
+      "label": "Episode",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Write call'",
+      "attribution": "exact",
+      "products": [
+        "zep"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:write-call"
+      ],
+      "salt": "38fc6cee1ab34851fe39ebf0f48f4da1"
+    }
+  ]
+}

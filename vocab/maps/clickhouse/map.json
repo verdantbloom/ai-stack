@@ -1,0 +1,21 @@
+{
+  "owner": "clickhouse",
+  "nodes": [
+    {
+      "id": "tracing-volume--billable-unit",
+      "label": "billable unit",
+      "sumo": "DataTransfer",
+      "content": "Word on the pricing page for the meter 'Tracing volume'",
+      "attribution": "exact",
+      "products": [
+        "langfuse"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tracing-volume"
+      ],
+      "salt": "94521f14171236bc8471f334fb0ca21c"
+    }
+  ]
+}

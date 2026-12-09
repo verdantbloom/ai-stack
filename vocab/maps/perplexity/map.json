@@ -1,0 +1,53 @@
+{
+  "owner": "perplexity",
+  "nodes": [
+    {
+      "id": "credit-per-operation--computer-credits",
+      "label": "Computer credits",
+      "sumo": "CurrencyMeasure",
+      "content": "Word on the pricing page for the meter 'Credit per operation'",
+      "attribution": "exact",
+      "products": [
+        "perplexity"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:credit-per-operation"
+      ],
+      "salt": "355a6b5dbec9182a1f8f1623adeefc7b"
+    },
+    {
+      "id": "search-request--pro-search",
+      "label": "Pro Search",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Search request'",
+      "attribution": "exact",
+      "products": [
+        "perplexity"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:search-request"
+      ],
+      "salt": "a476ec5b2ceb10fc1c70c733f552636b"
+    },
+    {
+      "id": "team-seat-month-with-a-minimum--granted-seat",
+      "label": "granted seat",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Team seat-month with a minimum'",
+      "attribution": "exact",
+      "products": [
+        "perplexity"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:team-seat-month-with-a-minimum"
+      ],
+      "salt": "091aebd15eacc49861b0e64f49a7bf7d"
+    }
+  ]
+}

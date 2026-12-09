@@ -1,0 +1,38 @@
+{
+  "owner": "letta",
+  "nodes": [
+    {
+      "id": "sandbox-running-hour-by-size--cloud-sandbox-runtime",
+      "label": "Cloud sandbox runtime",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Sandbox running-hour by size'",
+      "attribution": "exact",
+      "products": [
+        "letta-cloud"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:sandbox-running-hour-by-size"
+      ],
+      "salt": "c8dc7d5e54f08101039d6e8204cae7b7"
+    },
+    {
+      "id": "tool-cpu-second--cpu-time",
+      "label": "CPU time",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Tool CPU-second'",
+      "attribution": "exact",
+      "products": [
+        "letta",
+        "letta-cloud"
+      ],
+      "layer": "L3,L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tool-cpu-second"
+      ],
+      "salt": "5ef32b53cb37cdeac0cd66657c6f2628"
+    }
+  ]
+}

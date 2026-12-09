@@ -1,0 +1,53 @@
+{
+  "owner": "github",
+  "nodes": [
+    {
+      "id": "runner-minute--github-actions-minutes",
+      "label": "GitHub Actions minutes",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Runner minute'",
+      "attribution": "exact",
+      "products": [
+        "github-copilot-coding-agent"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:runner-minute"
+      ],
+      "salt": "51246034a9895946fd2748387a840323"
+    },
+    {
+      "id": "team-seat-month-with-a-minimum--granted-seat",
+      "label": "granted seat",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Team seat-month with a minimum'",
+      "attribution": "exact",
+      "products": [
+        "github-copilot"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:team-seat-month-with-a-minimum"
+      ],
+      "salt": "b4a852d23d10452cba87d4492ed7233b"
+    },
+    {
+      "id": "tokens-repriced-in-a-platform-unit--github-ai-credits",
+      "label": "GitHub AI Credits",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Tokens repriced in a platform unit'",
+      "attribution": "exact",
+      "products": [
+        "github-copilot"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tokens-repriced-in-a-platform-unit"
+      ],
+      "salt": "e23084c1c875c57e213621431493c67b"
+    }
+  ]
+}

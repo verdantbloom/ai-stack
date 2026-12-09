@@ -1,0 +1,53 @@
+{
+  "owner": "databricks",
+  "nodes": [
+    {
+      "id": "deployment-uptime--ai-search-unit",
+      "label": "AI Search unit",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Deployment uptime'",
+      "attribution": "exact",
+      "products": [
+        "databricks-agent-bricks"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:deployment-uptime"
+      ],
+      "salt": "e8edb9c98d39d6d4b7e03340d0d662cd"
+    },
+    {
+      "id": "platform-consumption-unit--dbu",
+      "label": "DBU",
+      "sumo": "CurrencyMeasure",
+      "content": "Word on the pricing page for the meter 'Platform consumption unit'",
+      "attribution": "exact",
+      "products": [
+        "databricks-agent-bricks"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:platform-consumption-unit"
+      ],
+      "salt": "f7b1610d98756b895bad4dd5a2c1dbd3"
+    },
+    {
+      "id": "tokens-repriced-in-a-platform-unit--model-serving-dbu-per-1m",
+      "label": "Model Serving DBU per 1M",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Tokens repriced in a platform unit'",
+      "attribution": "exact",
+      "products": [
+        "databricks-agent-bricks"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tokens-repriced-in-a-platform-unit"
+      ],
+      "salt": "e74cac2db3c060d613d61d665e77cc73"
+    }
+  ]
+}

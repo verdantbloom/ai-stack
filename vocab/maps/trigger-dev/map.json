@@ -1,0 +1,85 @@
+{
+  "owner": "trigger-dev",
+  "nodes": [
+    {
+      "id": "task-compute-second--compute-seconds",
+      "label": "compute seconds",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Task compute-second'",
+      "attribution": "exact",
+      "products": [
+        "trigger-dev"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:task-compute-second"
+      ],
+      "salt": "5a4a515dad66f24fd729d3d53b7c04e2"
+    },
+    {
+      "id": "task-compute-second--invocation",
+      "label": "invocation",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Task compute-second'",
+      "attribution": "exact",
+      "products": [
+        "trigger-dev"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:task-compute-second"
+      ],
+      "salt": "eb442516ddb14edbd6de6ce6ea1890d4"
+    },
+    {
+      "id": "team-seat-month-with-a-minimum--seat",
+      "label": "seat",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Team seat-month with a minimum'",
+      "attribution": "group",
+      "products": [
+        "trigger-dev"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:team-seat-month-with-a-minimum"
+      ],
+      "salt": "007bbf1fdd185b64ce7ce4806ecf3f7d"
+    },
+    {
+      "id": "team-seat-month-with-a-minimum--team-member",
+      "label": "team member",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Team seat-month with a minimum'",
+      "attribution": "group",
+      "products": [
+        "trigger-dev"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:team-seat-month-with-a-minimum"
+      ],
+      "salt": "e8854adba52c2a65a06280d18b196912"
+    },
+    {
+      "id": "team-seat-month-with-a-minimum--user",
+      "label": "user",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Team seat-month with a minimum'",
+      "attribution": "group",
+      "products": [
+        "trigger-dev"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:team-seat-month-with-a-minimum"
+      ],
+      "salt": "f74c460ad2641943d055c09ad8dbd024"
+    }
+  ]
+}

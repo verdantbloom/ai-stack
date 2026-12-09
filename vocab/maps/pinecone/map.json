@@ -1,0 +1,101 @@
+{
+  "owner": "pinecone",
+  "nodes": [
+    {
+      "id": "gb-month-gb-day-of-files-or-vectors--gb-month",
+      "label": "GB-month",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'GB-month / GB-day of files or vectors'",
+      "attribution": "group",
+      "products": [
+        "pinecone"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-month-gb-day-of-files-or-vectors"
+      ],
+      "salt": "1c4e7cb72e105965d3006af92da41fe1"
+    },
+    {
+      "id": "gb-month-gb-day-of-files-or-vectors--gib-month",
+      "label": "GiB-month",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'GB-month / GB-day of files or vectors'",
+      "attribution": "group",
+      "products": [
+        "pinecone"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-month-gb-day-of-files-or-vectors"
+      ],
+      "salt": "58a258e7d6ac56e528337f2eed7894d2"
+    },
+    {
+      "id": "plan-minimum--greater-of-500-mo-or-10-of-usage-spend",
+      "label": "Greater of $500/mo or 10% of Usage Spend",
+      "sumo": "Contract",
+      "content": "Word on the pricing page for the meter 'Plan minimum'",
+      "attribution": "group",
+      "products": [
+        "pinecone"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:plan-minimum"
+      ],
+      "salt": "7ed55eaf869774ffe72db3a3b0571525"
+    },
+    {
+      "id": "plan-minimum--minimum-usage",
+      "label": "minimum usage",
+      "sumo": "Contract",
+      "content": "Word on the pricing page for the meter 'Plan minimum'",
+      "attribution": "group",
+      "products": [
+        "pinecone"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:plan-minimum"
+      ],
+      "salt": "e4a6c6aa1e7c6f0c78fb8ac04e2498c4"
+    },
+    {
+      "id": "retrieval-call--read-unit",
+      "label": "read unit (RU)",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Retrieval call'",
+      "attribution": "exact",
+      "products": [
+        "pinecone"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:retrieval-call"
+      ],
+      "salt": "6baaf76edd78d6bc32d474062c6125bf"
+    },
+    {
+      "id": "write-call--write-unit",
+      "label": "write unit (WU)",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Write call'",
+      "attribution": "exact",
+      "products": [
+        "pinecone"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:write-call"
+      ],
+      "salt": "f43bc801d5b2949710477f36b2b072cd"
+    }
+  ]
+}

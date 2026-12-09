@@ -1,0 +1,357 @@
+{
+  "owner": "aws",
+  "nodes": [
+    {
+      "id": "browser-time--browser-tool",
+      "label": "Browser Tool",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Browser time'",
+      "attribution": "exact",
+      "products": [
+        "bedrock-agentcore"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:browser-time"
+      ],
+      "salt": "179248c381fa2ffa2b6d15bbd05d6469"
+    },
+    {
+      "id": "cache-read-token--cache-hit",
+      "label": "CACHE HIT",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "amazon-bedrock"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "3ec954520474827b5fa90fa195cf4ae4"
+    },
+    {
+      "id": "cache-read-token--cache-hits-and-refreshes",
+      "label": "Cache hits and refreshes",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "amazon-bedrock"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "d15ed46510d9eb061562ee4a1c711c57"
+    },
+    {
+      "id": "cache-read-token--cached-input",
+      "label": "Cached input",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "amazon-bedrock"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "4c7c16ca416ce86d7cadd19ed2b418cf"
+    },
+    {
+      "id": "cache-read-token--context-caching-price",
+      "label": "Context caching price",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "amazon-bedrock"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "807fd2f87a3c78c30d5a62d1be4a6fca"
+    },
+    {
+      "id": "cache-read-token--unknown",
+      "label": "(cached)",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "amazon-bedrock"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "4e615b10ae1a734012d8aa1071af8270"
+    },
+    {
+      "id": "committed-baseline--committed-baseline",
+      "label": "committed baseline",
+      "sumo": "Contract",
+      "content": "Word on the pricing page for the meter 'Committed baseline'",
+      "attribution": "exact",
+      "products": [
+        "bedrock-agentcore"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:committed-baseline"
+      ],
+      "salt": "d8138d1fd7dfe4afe569ee420ad8deae"
+    },
+    {
+      "id": "credential-request--identity",
+      "label": "Identity",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Credential request'",
+      "attribution": "exact",
+      "products": [
+        "bedrock-agentcore"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:credential-request"
+      ],
+      "salt": "39897e56b33c61994ad5625928059d98"
+    },
+    {
+      "id": "gpu-instance-hour--on-demand",
+      "label": "On-Demand",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU instance-hour'",
+      "attribution": "group",
+      "products": [
+        "aws-ec2"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-instance-hour"
+      ],
+      "salt": "2de8c7287951138478362901683702de"
+    },
+    {
+      "id": "gpu-instance-hour--price-gpu-hr",
+      "label": "Price/GPU/hr",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU instance-hour'",
+      "attribution": "group",
+      "products": [
+        "aws-ec2"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-instance-hour"
+      ],
+      "salt": "2c2a4f9981be17d484d8857a6b3da831"
+    },
+    {
+      "id": "gpu-instance-hour--vm-hour",
+      "label": "VM hour",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU instance-hour'",
+      "attribution": "group",
+      "products": [
+        "aws-ec2"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-instance-hour"
+      ],
+      "salt": "622efb689d02b14385af3745e0c40bf1"
+    },
+    {
+      "id": "management-fee--runtime-instances",
+      "label": "Runtime instances",
+      "sumo": "Contract",
+      "content": "Word on the pricing page for the meter 'Management fee'",
+      "attribution": "exact",
+      "products": [
+        "bedrock-agentcore"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:management-fee"
+      ],
+      "salt": "e07f068a9144c9c0e863551cac9d272a"
+    },
+    {
+      "id": "memory-event-record--short-term-long-term-memory",
+      "label": "Short-Term / Long-Term Memory",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Memory event / record'",
+      "attribution": "exact",
+      "products": [
+        "bedrock-agentcore"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:memory-event-record"
+      ],
+      "salt": "7f2fc3e096ad5099ebd4695ef10ab9e5"
+    },
+    {
+      "id": "policy-evaluation--policy",
+      "label": "Policy",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Policy evaluation'",
+      "attribution": "exact",
+      "products": [
+        "bedrock-agentcore"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:policy-evaluation"
+      ],
+      "salt": "c4a612ac1af17e00ee7ca7ac74668bcf"
+    },
+    {
+      "id": "provisioned-model-capacity--provisioned-throughput",
+      "label": "Provisioned Throughput",
+      "sumo": "Contract",
+      "content": "Word on the pricing page for the meter 'Provisioned model capacity'",
+      "attribution": "exact",
+      "products": [
+        "amazon-bedrock"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:provisioned-model-capacity"
+      ],
+      "salt": "76410c19e2e8e55008633b9cdb1498df"
+    },
+    {
+      "id": "provisioned-model-capacity--reserved-tier",
+      "label": "Reserved Tier",
+      "sumo": "Contract",
+      "content": "Word on the pricing page for the meter 'Provisioned model capacity'",
+      "attribution": "exact",
+      "products": [
+        "amazon-bedrock"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:provisioned-model-capacity"
+      ],
+      "salt": "fbe7b8d656bef08cbd4bb25ff0b70c41"
+    },
+    {
+      "id": "retrieval-call--agentic-retrieve",
+      "label": "Agentic Retrieve",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Retrieval call'",
+      "attribution": "exact",
+      "products": [
+        "bedrock-agents"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:retrieval-call"
+      ],
+      "salt": "1a099413442b80a0b470a058102a4f51"
+    },
+    {
+      "id": "retrieval-call--retrieve",
+      "label": "Retrieve",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Retrieval call'",
+      "attribution": "exact",
+      "products": [
+        "bedrock-agents"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:retrieval-call"
+      ],
+      "salt": "5fe76177f86243def9e301594c57434a"
+    },
+    {
+      "id": "text-unit--text-unit",
+      "label": "Text unit (1,000 characters)",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Text unit'",
+      "attribution": "exact",
+      "products": [
+        "amazon-bedrock"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:text-unit"
+      ],
+      "salt": "93fa8319228f6c921f16968a82e9cc72"
+    },
+    {
+      "id": "tool-invocation--gateway-api-invocations",
+      "label": "Gateway API Invocations",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Tool invocation'",
+      "attribution": "exact",
+      "products": [
+        "bedrock-agentcore"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tool-invocation"
+      ],
+      "salt": "efcd08588247cc0033ef2d4583013a0a"
+    },
+    {
+      "id": "tool-invocation--invoketool",
+      "label": "InvokeTool",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Tool invocation'",
+      "attribution": "exact",
+      "products": [
+        "bedrock-agentcore"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tool-invocation"
+      ],
+      "salt": "528c524f0d8c1390829c220c9fce5940"
+    },
+    {
+      "id": "vcpu-second-vcpu-hour-active--runtime-microvms-v2-cpu",
+      "label": "Runtime microVMs v2 CPU",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'vCPU-second / vCPU-hour, active'",
+      "attribution": "exact",
+      "products": [
+        "bedrock-agentcore"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:vcpu-second-vcpu-hour-active"
+      ],
+      "salt": "3f2d0a0805bfda22ee2a05507bb7b4d7"
+    }
+  ]
+}

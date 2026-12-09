@@ -1,0 +1,42 @@
+{
+  "owner": "nvidia",
+  "nodes": [
+    {
+      "id": "free-of-charge-proprietary-licence--only-for-use-in-systems-with-nvidia-gpus",
+      "label": "only for use in systems with NVIDIA GPUs",
+      "sumo": "License",
+      "content": "Word on the pricing page for the meter 'Free-of-charge proprietary licence'",
+      "attribution": "exact",
+      "products": [
+        "cuda",
+        "cudnn",
+        "ptx",
+        "sass",
+        "tensorrt"
+      ],
+      "layer": "L10,L11,L12,L15",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:free-of-charge-proprietary-licence"
+      ],
+      "salt": "227a303ee59db7174c6ae12fcee263c4"
+    },
+    {
+      "id": "per-gpu-software-subscription--gpu",
+      "label": "$ / GPU",
+      "sumo": "License",
+      "content": "Word on the pricing page for the meter 'Per-GPU software subscription'",
+      "attribution": "exact",
+      "products": [
+        "cuda",
+        "nvidia-nim"
+      ],
+      "layer": "L12,L8",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:per-gpu-software-subscription"
+      ],
+      "salt": "932be5f5adc9ceac0dce9b6c82b33cfd"
+    }
+  ]
+}

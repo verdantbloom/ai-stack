@@ -1,0 +1,181 @@
+{
+  "owner": "together-ai",
+  "nodes": [
+    {
+      "id": "cache-read-token--cache-hit",
+      "label": "CACHE HIT",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "together-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "72540b2e6c2ed38f9cbd143e7602bcfa"
+    },
+    {
+      "id": "cache-read-token--cache-hits-and-refreshes",
+      "label": "Cache hits and refreshes",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "together-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "96dc6df19caaa86d722b12c7362b88ff"
+    },
+    {
+      "id": "cache-read-token--cached-input",
+      "label": "Cached input",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "together-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "d5810d4d8a6be3c5f0031b5873f83314"
+    },
+    {
+      "id": "cache-read-token--context-caching-price",
+      "label": "Context caching price",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "together-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "f7dc4857db4427f4dafa3caf5b273ba6"
+    },
+    {
+      "id": "cache-read-token--unknown",
+      "label": "(cached)",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "together-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "a20fbb78c7bb8faf2e29a5252ab3ceb0"
+    },
+    {
+      "id": "container-session--per-session",
+      "label": "per session (60 minutes)",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Container session'",
+      "attribution": "exact",
+      "products": [
+        "together-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:container-session"
+      ],
+      "salt": "f4a494fe227fe4a83c13d5e968b2644e"
+    },
+    {
+      "id": "fine-tuning-token--serverless-training-api",
+      "label": "Serverless Training API",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Fine-tuning token'",
+      "attribution": "group",
+      "products": [
+        "together-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:fine-tuning-token"
+      ],
+      "salt": "075935b0d374da06b6ce99aebb9510f2"
+    },
+    {
+      "id": "fine-tuning-token--supervised-fine-tuning",
+      "label": "Supervised Fine-Tuning",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Fine-tuning token'",
+      "attribution": "group",
+      "products": [
+        "together-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:fine-tuning-token"
+      ],
+      "salt": "71698f52e847fa0b2ecf2eb838dafade"
+    },
+    {
+      "id": "gpu-second--per-gpu-hour",
+      "label": "per GPU-hour",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU-second (serverless)'",
+      "attribution": "group",
+      "products": [
+        "together-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-second"
+      ],
+      "salt": "32c6718d4aa2113cffd174c7c177ebe8"
+    },
+    {
+      "id": "gpu-second--per-gpu-second",
+      "label": "per GPU-second",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU-second (serverless)'",
+      "attribution": "group",
+      "products": [
+        "together-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-second"
+      ],
+      "salt": "9c185ce1ae5eb75793674f5c2075358f"
+    },
+    {
+      "id": "provisioned-model-capacity--reserved-throughput",
+      "label": "Reserved Throughput",
+      "sumo": "Contract",
+      "content": "Word on the pricing page for the meter 'Provisioned model capacity'",
+      "attribution": "exact",
+      "products": [
+        "together-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:provisioned-model-capacity"
+      ],
+      "salt": "9852e0eb105c6a99eaa2be2dd71da6ce"
+    }
+  ]
+}

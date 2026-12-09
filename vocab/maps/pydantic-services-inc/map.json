@@ -1,0 +1,21 @@
+{
+  "owner": "pydantic-services-inc",
+  "nodes": [
+    {
+      "id": "tracing-volume--telemetry-records",
+      "label": "telemetry records",
+      "sumo": "DataTransfer",
+      "content": "Word on the pricing page for the meter 'Tracing volume'",
+      "attribution": "exact",
+      "products": [
+        "pydantic-ai"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tracing-volume"
+      ],
+      "salt": "9c8d4113f7e0c4d22e4c2b43b9323be6"
+    }
+  ]
+}

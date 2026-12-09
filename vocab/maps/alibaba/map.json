@@ -1,0 +1,21 @@
+{
+  "owner": "alibaba",
+  "nodes": [
+    {
+      "id": "sandbox-running-hour-by-size--fc-agent-sandbox",
+      "label": "FC Agent Sandbox",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Sandbox running-hour by size'",
+      "attribution": "exact",
+      "products": [
+        "alibaba-cloud-agentrun"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:sandbox-running-hour-by-size"
+      ],
+      "salt": "71bafd38a8d03dead49d61d292d90bc8"
+    }
+  ]
+}

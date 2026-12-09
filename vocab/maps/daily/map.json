@@ -1,0 +1,37 @@
+{
+  "owner": "daily",
+  "nodes": [
+    {
+      "id": "agent-session-minute--active-agent-minute",
+      "label": "active agent minute",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Agent-session minute (voice)'",
+      "attribution": "exact",
+      "products": [
+        "pipecat"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:agent-session-minute"
+      ],
+      "salt": "7de3d21f36af00eafe696a6b7e3611a8"
+    },
+    {
+      "id": "agent-session-minute--reserved-minute",
+      "label": "reserved minute",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Agent-session minute (voice)'",
+      "attribution": "exact",
+      "products": [
+        "pipecat"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:agent-session-minute"
+      ],
+      "salt": "261821bf2eb3b59415dbfb121c73b23a"
+    }
+  ]
+}

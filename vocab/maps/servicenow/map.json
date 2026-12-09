@@ -1,0 +1,21 @@
+{
+  "owner": "servicenow",
+  "nodes": [
+    {
+      "id": "conversation-resolution--assist",
+      "label": "assist",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Conversation / resolution'",
+      "attribution": "exact",
+      "products": [
+        "servicenow-ai-agents"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:conversation-resolution"
+      ],
+      "salt": "f99db30c77d9c241aef61bb645f7d20d"
+    }
+  ]
+}

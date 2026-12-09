@@ -1,0 +1,149 @@
+{
+  "owner": "deepseek",
+  "nodes": [
+    {
+      "id": "cache-read-token--cache-hit",
+      "label": "CACHE HIT",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "deepseek-models"
+      ],
+      "layer": "L9",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "cefd349cd134dea097337c9451671974"
+    },
+    {
+      "id": "cache-read-token--cache-hits-and-refreshes",
+      "label": "Cache hits and refreshes",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "deepseek-models"
+      ],
+      "layer": "L9",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "2c5a3e9af37d1dadadf5aa69ad8e78f3"
+    },
+    {
+      "id": "cache-read-token--cached-input",
+      "label": "Cached input",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "deepseek-models"
+      ],
+      "layer": "L9",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "489c914732baeb23acde6b57fe1828a2"
+    },
+    {
+      "id": "cache-read-token--context-caching-price",
+      "label": "Context caching price",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "deepseek-models"
+      ],
+      "layer": "L9",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "0b971f2097733b1c9abf6abc45b597d3"
+    },
+    {
+      "id": "cache-read-token--unknown",
+      "label": "(cached)",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "deepseek-models"
+      ],
+      "layer": "L9",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "150d5d78bfbaf64e89b7bd7a521fdc36"
+    },
+    {
+      "id": "input-token--base-input-tokens",
+      "label": "Base input tokens",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "deepseek-models"
+      ],
+      "layer": "L9",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "94063a2e06d82da24ebd6ec177d41fa7"
+    },
+    {
+      "id": "input-token--cache-miss",
+      "label": "CACHE MISS",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "deepseek-models"
+      ],
+      "layer": "L9",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "f443cd9118de0205c2309f3f7be80b3e"
+    },
+    {
+      "id": "input-token--input",
+      "label": "Input",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "deepseek-models"
+      ],
+      "layer": "L9",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "6794756a293f7fdb461e44cb13a0b43b"
+    },
+    {
+      "id": "input-token--input-price",
+      "label": "Input price",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "deepseek-models"
+      ],
+      "layer": "L9",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "d87f326f12d92ac4b4bd51b00e6292c7"
+    }
+  ]
+}

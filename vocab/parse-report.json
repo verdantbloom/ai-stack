@@ -1,0 +1,68 @@
+{
+  "ambiguous_words": {
+    "credits": [
+      "credit-per-operation",
+      "tokens-repriced-in-a-platform-unit"
+    ],
+    "action": [
+      "credit-per-action",
+      "per-action-credit-charge",
+      "step-level-execution",
+      "tool-invocation"
+    ],
+    "flex credits": [
+      "credit-per-action",
+      "per-action-credit-charge"
+    ],
+    "message credits": [
+      "credit-per-operation",
+      "message"
+    ]
+  },
+  "unparsed_segments": [
+    [
+      "Output token",
+      "\"Output\", \"Output price (including thinking tokens)\" (all L7 APIs)"
+    ],
+    [
+      "Agent-session minute (voice)",
+      "\"WebRTC participant minutes\""
+    ],
+    [
+      "Deployment uptime",
+      "\"Databricks Apps\" DBU-hours"
+    ],
+    [
+      "Search request",
+      "\"Web Search on AgentCore\", \"Web Answer\""
+    ],
+    [
+      "Credit per action",
+      "\"Copilot Credit\" (Copilot Studio)"
+    ],
+    [
+      "Platform consumption unit",
+      "\"vCU\" / \"CU-hour\" (Zilliz)"
+    ],
+    [
+      "Platform consumption unit",
+      "\"Anyscale Credits\""
+    ],
+    [
+      "Platform consumption unit",
+      "\"Temporal Credits\""
+    ],
+    [
+      "Usage multiple",
+      "\"5x Pro usage\" (Claude Max)"
+    ],
+    [
+      "Capacity reservation",
+      "\"Capacity Blocks\" (EC2)"
+    ],
+    [
+      "Capacity reservation",
+      "\"1-Click Clusters\" (Lambda)"
+    ]
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "owner": "ollama",
+  "nodes": [
+    {
+      "id": "input-token--base-input-tokens",
+      "label": "Base input tokens",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "ollama"
+      ],
+      "layer": "L8",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "0d06ae9ee1394c3366c7c6976020779b"
+    },
+    {
+      "id": "input-token--cache-miss",
+      "label": "CACHE MISS",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "ollama"
+      ],
+      "layer": "L8",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "e7f10d0e6b5e6d296be077c16202f415"
+    },
+    {
+      "id": "input-token--input",
+      "label": "Input",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "ollama"
+      ],
+      "layer": "L8",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "e96dfecfe52fbc476b0dcf0bcd0031ae"
+    },
+    {
+      "id": "input-token--input-price",
+      "label": "Input price",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "ollama"
+      ],
+      "layer": "L8",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "a545a9ee1154d656b56930b8be038bd0"
+    },
+    {
+      "id": "plan-fee-with-included-usage--included-inference-credits",
+      "label": "included inference credits",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Plan fee with included usage'",
+      "attribution": "exact",
+      "products": [
+        "ollama"
+      ],
+      "layer": "L8",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:plan-fee-with-included-usage"
+      ],
+      "salt": "a3650aaaf5c33f8721a09607b117fb10"
+    }
+  ]
+}

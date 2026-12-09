@@ -1,0 +1,21 @@
+{
+  "owner": "n8n",
+  "nodes": [
+    {
+      "id": "workflow-run--workflow-execution",
+      "label": "workflow execution",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Workflow run'",
+      "attribution": "exact",
+      "products": [
+        "n8n"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:workflow-run"
+      ],
+      "salt": "e0df6195a8a819c639d6f1a60b8e4c6e"
+    }
+  ]
+}

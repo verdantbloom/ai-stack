@@ -1,0 +1,69 @@
+{
+  "owner": "relevance-ai",
+  "nodes": [
+    {
+      "id": "credit-per-action--action",
+      "label": "Action",
+      "sumo": "CurrencyMeasure",
+      "content": "Word on the pricing page for the meter 'Credit per action'",
+      "attribution": "exact",
+      "products": [
+        "relevance-ai"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:credit-per-action"
+      ],
+      "salt": "b67fa8766ba04cf9eebc093f1d723e8b"
+    },
+    {
+      "id": "credit-per-action--vendor-credit",
+      "label": "Vendor Credit",
+      "sumo": "CurrencyMeasure",
+      "content": "Word on the pricing page for the meter 'Credit per action'",
+      "attribution": "exact",
+      "products": [
+        "relevance-ai"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:credit-per-action"
+      ],
+      "salt": "a2189eb3aee6ca9433384ea8a6882310"
+    },
+    {
+      "id": "per-action-credit-charge--action",
+      "label": "Action",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Per-action credit charge'",
+      "attribution": "exact",
+      "products": [
+        "relevance-ai"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:per-action-credit-charge"
+      ],
+      "salt": "94ac042293c6999e6cb9323af8b116e7"
+    },
+    {
+      "id": "tool-invocation--action",
+      "label": "Action",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Tool invocation'",
+      "attribution": "exact",
+      "products": [
+        "relevance-ai"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tool-invocation"
+      ],
+      "salt": "9eeb555d8392338a7287642a7fb807cf"
+    }
+  ]
+}

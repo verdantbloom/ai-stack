@@ -1,0 +1,361 @@
+{
+  "sumo_terms_sha": "f622ee495e410d336b93ccc8a94abffae7f098f313d1946350c4440c74b1a540",
+  "maps": [
+    {
+      "owner": "agno-agi",
+      "root": "3c44ce44dcac9fd0d0a1cbe3b694f2260ce16a5377929b8dd14e723875ee3493",
+      "sig_sha": "66a85e25ffaeeab48c8ed151298fd61f01db7921aedf9af47a8fa65926adcc68"
+    },
+    {
+      "owner": "ai-stack",
+      "root": "9132172cb40d9830509a84bf6320c171cb18fe12ee6406a4c3ba8d9e94eb4656",
+      "sig_sha": "b5cd39a857eed85279869cc21fb94f99712318dab733d201d7e3fd82759d5f41"
+    },
+    {
+      "owner": "alibaba",
+      "root": "62377b9a19601943bd24b23dcfb1823865aa5380f7e46f797b4fc223095fdccd",
+      "sig_sha": "2321132dc829e1c9bdc8deac71c9a25372bd8f137af1129b65dda93780a919ea"
+    },
+    {
+      "owner": "anthropic",
+      "root": "8c4c3acd2f844e7701e30c469436455aaed59f07eaf66da0b5e55e1a6847620f",
+      "sig_sha": "f3fc76a766facd7e660c678f092883c008a26eed2c2e88990f2e7f4df5f42706"
+    },
+    {
+      "owner": "anysphere",
+      "root": "454165860d0511f1771ceb6bae3b0d49933fbe7ef4b04b56ef5621a69b86e86f",
+      "sig_sha": "ec65b3d3adfa273c9de1012386dafd1745aed4c75e200eddd00ab6d16e7ed19c"
+    },
+    {
+      "owner": "arize-ai",
+      "root": "e042e8513df5943fe9de9baa1ea0e241d0d26c31e92d0942e105b9a80cdf5d9c",
+      "sig_sha": "332109854043f822d61a602fd268a6787a78b7fac29a87dac93391bdeb9ea92c"
+    },
+    {
+      "owner": "aws",
+      "root": "dc88cb7aa37bd7ba5a78f8903ab78fdaf5761685394a7475a2860d40b4a1f271",
+      "sig_sha": "63828c0f4466e87ca82d1d8ae07e8b287f0a8fec4161c498a28cec5d7bf7150a"
+    },
+    {
+      "owner": "braintrust-data",
+      "root": "e7ba50c660b28b1e27c106f8d996a4c55b63b64f180f228e3a75968c5a21c9e4",
+      "sig_sha": "45c97014166d5cc55f6e844be8cfc9c99d6b873b8237ef03975775bbec2c170e"
+    },
+    {
+      "owner": "brave-software",
+      "root": "0aff1399aaf8b36503c6495eb7931f5eccb831e8f02a3c23241c5599c4d67b11",
+      "sig_sha": "798f06405a4b6b83ca63010ff65627defc517ffe21a5c4809b7fd4773ce600ec"
+    },
+    {
+      "owner": "browser-use",
+      "root": "2606864fb01171ab467466a11aca5e554286da0ee7428489e38f1b9474b6a209",
+      "sig_sha": "cf8f78804727047dd7334816d1081d0429a17ae6d387b658ac106826902e45bd"
+    },
+    {
+      "owner": "browserbase",
+      "root": "e626b2cfefe183a1b2df1a5179d06e9beac9802524b4d6c9193c31e219652668",
+      "sig_sha": "ef7548b668df217b2e6191aaba6321bff2680719eaed594c2e3499abccc35458"
+    },
+    {
+      "owner": "chroma-core",
+      "root": "1fda73894faa47bb424662458dd71f3a1c31d1c6ff08195849bf9cbac362d872",
+      "sig_sha": "c63b4face0a0fc085eac3bd0c50d86712cecec9b00721d9db4b78a5dfd99e281"
+    },
+    {
+      "owner": "clickhouse",
+      "root": "a8c29f8d50f6350d2107cb056e5188f7ba0dbfe36c67d7a034ad42410bb642b4",
+      "sig_sha": "420d829cfcbf60ad49da397b33ca9423634b41d990d07a2f6857dd340c329812"
+    },
+    {
+      "owner": "cloudflare",
+      "root": "6ec3e6546e0d68c4fa576036ff18192c07da88c82760b8b0be44e062d3d04ff2",
+      "sig_sha": "6e6c44b8f4ff81f06dc57e4eb14dc8dddfcac2662e06d42e9b332071fe763dc2"
+    },
+    {
+      "owner": "cognition",
+      "root": "fc1ef08bbcda5cd468aa4177eb5514a57056fef34e84da354a9b5af9d4d74c12",
+      "sig_sha": "396cf158d8b6d60d5fd8904593ef8f919894809a987bb9063bb9c8a4fa84f188"
+    },
+    {
+      "owner": "composio",
+      "root": "64a5abffaef567fcb4e9f34d598da7923d228e853d855518745ba4e2ef90d7e8",
+      "sig_sha": "2665cfeb7b90abc0d67d747c21ad9774c0641e18d1e78fce49e79845c9c760fb"
+    },
+    {
+      "owner": "coreweave",
+      "root": "3791b026fcc047f8927ed55417f7b5f3d1b3f094218f40acca19a5229d06e3db",
+      "sig_sha": "219a2685794ad5377616ce6a7e7161ea96065b9c9a2e6a7edc41378c1f2a4d66"
+    },
+    {
+      "owner": "crewai",
+      "root": "dc66b8eef2ce80b5fd84cb67b09783da3d0ae53db72ef1e1e4ab50acb85ca7cd",
+      "sig_sha": "f2ed3248d5b302db170485bea28338f3e6fd5966b5c45c64e47e18150dbf0ba2"
+    },
+    {
+      "owner": "daily",
+      "root": "83bff191edf0aef0e31ec4aa214c54d66aa34c5d1f6745e93b86830c1518991a",
+      "sig_sha": "abd1de7f9af643d6aa75e3ea50cf0fff71dc013cdf0bec2150bbd41779111be3"
+    },
+    {
+      "owner": "databricks",
+      "root": "f98f66d37ecc6d03b223ee34e6d57ec30bbe3b78fa25e0670c25d8ffad8e5c4e",
+      "sig_sha": "07160ed41c06e6bd7fb62f333d91f325c6ad4a313236b9ad864d3ec727bca557"
+    },
+    {
+      "owner": "daytona",
+      "root": "5818597f914d720138806e49f303de9931fcf48c7582ae1a62c912e7c278ef18",
+      "sig_sha": "c36be5700db27fd3f0dddb14d3716bad6c255921fd49b9fc3b2385fc02182c22"
+    },
+    {
+      "owner": "deepseek",
+      "root": "cef19cbd19d99cccef8af99574c9a195465f46396ad7b3abaab24316d0ee7856",
+      "sig_sha": "66097965fcac048d9b3085ab232086ea88a286ed00485d12646ef38b5de9a997"
+    },
+    {
+      "owner": "digitalocean",
+      "root": "79946902ac335dff20e7d8e1af43a302854c70e94fd9cae2c6c6cd3cf7681d4c",
+      "sig_sha": "eeab20fad77f4e2ed7054496042075e687a99fe348b335bcd3d9ff8539bf5680"
+    },
+    {
+      "owner": "e2b",
+      "root": "9a1149db0b1521db686eb55dc5373484c1fc3396dcea3315c8a79960f9ee890b",
+      "sig_sha": "fa47c7456486904a8ed7779a1f68c445c278dce6f5917775642c9c7b7882110b"
+    },
+    {
+      "owner": "exa",
+      "root": "cb4be7a6a7588f6b59feb2a80d9320642edec816f959e7df398abe2e488e8928",
+      "sig_sha": "23cb8639e0c74322fdeded237b216deb543f027f9485064abbf8e8c3534e59b0"
+    },
+    {
+      "owner": "firecrawl",
+      "root": "f9aabc306e3cacbb2847b17cbbbd4d9c8876982c1508652bb7ed21fe833ac85d",
+      "sig_sha": "c914427a247ab79587293e5058a1703e6b356dd5b7c5cfee719c302e6b45ee81"
+    },
+    {
+      "owner": "fireworks-ai",
+      "root": "60a6b735912ffff88f46c2d4f438833fe935f8fabc206c67fc181ad16df749e7",
+      "sig_sha": "0594ef8c40e2919ee245935ce9da352bd60daa53047d37eb246fa4f757b2979a"
+    },
+    {
+      "owner": "github",
+      "root": "6ad73a33d0cfef94f65671a95073e4b7c213e19c7fa13b1175e3563a0b3dd055",
+      "sig_sha": "887fae730f0dd397776ad207c02ab3de08bb4cce97f8f906e777dad3f12d0907"
+    },
+    {
+      "owner": "google",
+      "root": "c9edc987c2395c200d8abc912f3f03a36874e2b2cdd7827d4916444295e73a31",
+      "sig_sha": "d31f9fbf2210c613c5f0c1696a10d5175ceee637902e63adf1f7b640fcf4634f"
+    },
+    {
+      "owner": "groq",
+      "root": "95f947110eff906e3b03a4edee23ed1f38835837d706bf1b79e986b13de2c2a9",
+      "sig_sha": "47472122e75cf4c97da11fc5dcd16443dbcaf151bb6e5fc1eed958bb07a0c80e"
+    },
+    {
+      "owner": "hugging-face",
+      "root": "474beffeb90cb832e2d26458624736e53d352430cad9b1af51b2c476371ee240",
+      "sig_sha": "d192af1be612d6565f998861a6349dbd7f48c64ee02bbf9ad899105cf06755f2"
+    },
+    {
+      "owner": "ibm",
+      "root": "9d6f92093ca97b2a3b530e1d162df4ca88cdc1b16b4e7404a4aeb5a249d3f465",
+      "sig_sha": "fcc1e3e7fff9570ef4cd915239aa1bdb56053ccf6994945677c944db6a520800"
+    },
+    {
+      "owner": "inngest",
+      "root": "6fad0e61a606fabf54c319b4f75e966bb70598cce07439a70c89b5cd65462783",
+      "sig_sha": "313a3017116299b2740635c3a559654b52ad672c0557357bf9910e09a11e6dd1"
+    },
+    {
+      "owner": "kepler-software-inc",
+      "root": "65cd4bbbd4da0a99baa83d644a4181c86ebc1404361d74b5a13f0143e4166b22",
+      "sig_sha": "e22025a967179de2a18ae60f5e80b153143f7be76980f96e33b69f9f34edcde2"
+    },
+    {
+      "owner": "khronos-group",
+      "root": "d03ef9e9d7d3d5a36be613d419ca5379a51c53d19f0dfe37a7a3b2543ea0b0d3",
+      "sig_sha": "abf361fe13a40573388f27a5d3248e58faead99b484618b39e316b6b8793ae0a"
+    },
+    {
+      "owner": "lambda",
+      "root": "08c003c1a4743a4529bab3cec935202707ba425853727b5d01b8180c47063ca0",
+      "sig_sha": "acfb2fc077a592c69e0aa39da1fb2c9da06f6c17e2d978c7a0f5f718f13a3ba0"
+    },
+    {
+      "owner": "langchain",
+      "root": "86f9a9fb080b52b5387bd1715cdda98aa551c4a505b13953c605f6ba3a4eb7c3",
+      "sig_sha": "4fd2e04150778a1650745785890ebf294fddc1eef8c9b48fe8c737a0b47d8654"
+    },
+    {
+      "owner": "langgenius",
+      "root": "dd4cba4c88ccb4f70062b0b68fe0d87278b9dacd1479f7fff35cd6df16da7de4",
+      "sig_sha": "36def47cb3fb79f814f8050d075ba717bed49a8d0a342d5ac119f6730ccd6943"
+    },
+    {
+      "owner": "letta",
+      "root": "3c729e0ff2e81070f826e0dd9d154fcb35c0bb9290dd7720c1008ec9718e8549",
+      "sig_sha": "9557e9991dc8567aed5306c4647ced6378623176d40a7927a0de12a5fc21cfd9"
+    },
+    {
+      "owner": "livekit",
+      "root": "2c2a62d565957d460816c140e77428de1cad3c1af7236b9fdf4cf62fef1c454b",
+      "sig_sha": "45d87818e9b1723de07b76def141285549f1572ed3113198489cfe7a0b9acf12"
+    },
+    {
+      "owner": "mem0ai",
+      "root": "6c55326a55be0fc66935175036878fb4558c10a5f25839865208356bf9ec6b25",
+      "sig_sha": "a86ef09c797c26be8756c944ff5edf07d9591315a1651ff876d09f8549bd0e99"
+    },
+    {
+      "owner": "microsoft",
+      "root": "20fce8c2c393a91f00b2e79ed2a53812eca0e9f1d3c0bb1d8e596da253f999a8",
+      "sig_sha": "5c6c6d9f1a965bc4a503619c6eeb5bbf5dae748ccdcf912ab730d9d6ecf3e43a"
+    },
+    {
+      "owner": "milvus-io",
+      "root": "8111f1f1dcfc6f5b39d92f88c2feb9e64f67d4a6595622ae8e2e5c28ae89dc26",
+      "sig_sha": "051a338ff05cdd2d64c043d8c2e51fc1304fe580312e227aec34a567205fd96d"
+    },
+    {
+      "owner": "mistral-ai",
+      "root": "42f7fde29cd0fc2ade842686261fd7a45207e851f25247c366082ed4b610bce6",
+      "sig_sha": "51c05fce084d69dc9dd0cb476dcbddffc5d148192819161f9ae553ba7346ceb1"
+    },
+    {
+      "owner": "modal-labs",
+      "root": "449354899d14fbaa3e6d416924b7c51c52f66a78e62a628e7edbdd9c004bdbf8",
+      "sig_sha": "4448c78706541494575c401bead3d051ebed2b602a8350ecc0b65a826d37c028"
+    },
+    {
+      "owner": "n8n",
+      "root": "6748e6c829ee652896f3876d95c1e1acc9ba28937de8554ef16324ab27ed3f8a",
+      "sig_sha": "d75b9676e2ae3dbd561a570e4590d7d20576c5e709c60c011a58151c2579e0ee"
+    },
+    {
+      "owner": "nebius",
+      "root": "ecfda93a111f09bbebea713ddd484c9549d3b328b0cb289f876febeb2d260ef9",
+      "sig_sha": "f49c70bef8691a5e5652c4bdf12911579bb3b015ae42041253e7dc98ca92b72a"
+    },
+    {
+      "owner": "nvidia",
+      "root": "7be07160413ea5daeb968a84e9c163ba646f2a9d377798eb0853d8989eb87b8b",
+      "sig_sha": "3054cc5ca0e510c9366846ae9e911e3f5ce923e9213f5022ee6f35e6e618640a"
+    },
+    {
+      "owner": "ollama",
+      "root": "83c6cc847464dc5e8ed45ad8ad203ae680c26130e036fe90fe0df8e3657e21cb",
+      "sig_sha": "f445573af893cc703d0dd39dd5086593ad36d3f5249ba28c950dee7f42f9f035"
+    },
+    {
+      "owner": "openai",
+      "root": "aa7ca77b868421740a39d82295fab03bdd65adef8de3c1b77aba1ccba4775a6d",
+      "sig_sha": "139bf26658f7456adc2baa3c569e7c0bc96cddb94bad87f01f39ee8dd0aa096b"
+    },
+    {
+      "owner": "openai-and-stripe",
+      "root": "2bdf1d8debece8a634572a47f1c54876a31dbc7f7e965485449ccfa8ec3660fa",
+      "sig_sha": "3912286cac31935f4b6f9874862ae934f663c86e1ed2577225163238db0f51af"
+    },
+    {
+      "owner": "oracle",
+      "root": "d62f8bc3e1ea20ea8610d9a70319c386bdc3b0c676346d761a4091d57c604055",
+      "sig_sha": "97e6d6979db0248a64b964638b54803f215aa29b3616e5bfebf3c5bbb453e87d"
+    },
+    {
+      "owner": "perplexity",
+      "root": "593cefe1c7967479021929365c438724d2336a6e14b8ab2aca9935fe797a56da",
+      "sig_sha": "3252ca7ed5266d3c5f43630a2b622b3fb2f270f7f014b2dff482e24c9e77a095"
+    },
+    {
+      "owner": "pinecone",
+      "root": "fa0f0fac149918d9415f76a4af46d9b1888ff6297613400f45859e1b9f5287d3",
+      "sig_sha": "6d9227b54a09fe9f80d295eafd3c3505df09c95f51b4e86ede08d50db10687fb"
+    },
+    {
+      "owner": "portkey",
+      "root": "37bd6163ed642642c08156f5ccd0f10c6ed45e837501c8b48395186c91670cc6",
+      "sig_sha": "88f6a0a4060586f5c54ec4b022a481089d73a787e763cd40f385d552163623ea"
+    },
+    {
+      "owner": "pydantic-services-inc",
+      "root": "2ff0eda210a43d59a38cc26a62a7e4417411683e6d94a2b77182c3c5b893130a",
+      "sig_sha": "eab43f168ceb50e85a2230b03a3cc3cc0d9d20273b9a7e9e404c22f219cf3cfb"
+    },
+    {
+      "owner": "ray-project",
+      "root": "5e7f86c6a476ff0afeda449f1871cc82515e24fdc8005dc5e1700634871130a5",
+      "sig_sha": "d34658aff57ba269f8ce80960d4c360820807a529518b022ca66b64d1b91c351"
+    },
+    {
+      "owner": "relevance-ai",
+      "root": "b0e5fd26a121b3cc36e7f8b3e8cc139849572e7c3ad806d406ff88ffce1a7237",
+      "sig_sha": "871cf358d87ba4e0a50d733478799571865e2a2d4600f7b8b8697dec542f827a"
+    },
+    {
+      "owner": "restate",
+      "root": "8377dcc6337a7e9166bc27f3f4eefe4559dd74c1951e4344cc24aca4c04842cb",
+      "sig_sha": "65168106fcf1bd9be908278f286d44d3b6bef73c82e45bb4ac676d1fc2a35fd1"
+    },
+    {
+      "owner": "run-llama",
+      "root": "bd0d406a205d79a5ebe552b22aaa0d0d37493c48df3d08c3c6f34bace0f4f475",
+      "sig_sha": "34b70287241970f78b0b52283d3962d4598fb819013c556b9b0eadf1d350547e"
+    },
+    {
+      "owner": "runpod",
+      "root": "72fb9175e4731de606632e5d6411644523dc43330e80a1b7e8f284ecbec56604",
+      "sig_sha": "6768c0620c70687307ea563d14d7a677aeb9ea7dfb8a60afbd17607291710081"
+    },
+    {
+      "owner": "salesforce",
+      "root": "f9fecc3baae6d67478df79b164ad9d63898734f0d5be3a9d261e98daacd190d0",
+      "sig_sha": "002256654529cbd922c6a180cd208dde9c3e7d3e0e8f089ab483d558c7d79140"
+    },
+    {
+      "owner": "servicenow",
+      "root": "66c025b96e2cb31208bc3c6f351fedd69c9e04ae1c16f67e5d6f68dbb3c17290",
+      "sig_sha": "40b8c15621cc0a2b93d8207a837673b2844ca53287435c43ce07dc237ec29306"
+    },
+    {
+      "owner": "snowflake",
+      "root": "e037a3cf5a8abbcd06c2796f0e3f458e5231b13648cbf8ccc14e542bf1a53c13",
+      "sig_sha": "3c7d965ce7a8ba71322ce69100f40e3f6ff5192f7c7fc02a67c6f3c2f145eb4c"
+    },
+    {
+      "owner": "temporal-technologies",
+      "root": "d626ecc044e6dcf674a059d919b46609cb1c476131af774b17d37eec12ee6584",
+      "sig_sha": "0c80ad8052cd486cd7f62bc1dbc5b16cfb37b3263d2f72dd57e4779403ed41b8"
+    },
+    {
+      "owner": "together-ai",
+      "root": "a413a71760256efd25fd68eaa032512c8a46032012c2e69694f296710a8d5c87",
+      "sig_sha": "b1d56fdd14eb902cde3ed597c8d92e321e4b47e81cfa357e4b39b0671a1a18bf"
+    },
+    {
+      "owner": "trigger-dev",
+      "root": "d190ca8c4c3131de3f16397e8606d42653e588f20ca1e22e86226c2bcb35438c",
+      "sig_sha": "db7cf56044fb887b8f7d86d7da5ff4902dd7ae4d65f6f4f43368f531252f167b"
+    },
+    {
+      "owner": "vercel",
+      "root": "4d5f95f43e11b38389119e1756c630cbec57a829e0689f9806e6c62b0bab87ad",
+      "sig_sha": "368da05b75a38142069fcff4c4f9999a52a29ec97abb2383c2e972edbf2c345f"
+    },
+    {
+      "owner": "weaviate",
+      "root": "9346a3ac25a853b3f057ba67a1927ba4925febec5a35ae2f4ea8ff4725bb8ce4",
+      "sig_sha": "7895ba0042ead26df438c808447f89d335db7ff985a227a90a43cf59d16123ec"
+    },
+    {
+      "owner": "workday",
+      "root": "7cc354256bf6496fbf11319a14da42ff4b0fa67033549edaf07d72cd43cb32c5",
+      "sig_sha": "1c3a4d14ff97600ddffee7ffd4f76ec1878346bc4faa63fb1785b5f9812ccdde"
+    },
+    {
+      "owner": "zep-ai",
+      "root": "50e4e4361a7d26309ea0614cdc3c9ebdc9731c20a8d7d44873c78ff223221474",
+      "sig_sha": "556646cad4ccbea9974648dbee58cd5a14f07009b2842fb68d9c740d0761bf63"
+    }
+  ],
+  "top_root": "c391f655d1b0e4d89198258d2802707aca3d104f5619a7e5b28685c1477d11f4"
+}

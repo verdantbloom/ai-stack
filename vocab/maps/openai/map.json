@@ -1,0 +1,279 @@
+{
+  "owner": "openai",
+  "nodes": [
+    {
+      "id": "cache-read-token--cache-hit",
+      "label": "CACHE HIT",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "openai-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "95aed7a85e590387db341087e39a459d"
+    },
+    {
+      "id": "cache-read-token--cache-hits-and-refreshes",
+      "label": "Cache hits and refreshes",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "openai-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "eb21df372f82ef52c7e642c4dc338975"
+    },
+    {
+      "id": "cache-read-token--cached-input",
+      "label": "Cached input",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "openai-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "d474bade481fbb53c5d9ea88a04e7565"
+    },
+    {
+      "id": "cache-read-token--context-caching-price",
+      "label": "Context caching price",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "openai-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "d59833c9771c5d4c9f24bdc99b7bb3c9"
+    },
+    {
+      "id": "cache-read-token--unknown",
+      "label": "(cached)",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "openai-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "473076281910f32dd7802add1c4077cd"
+    },
+    {
+      "id": "cache-write-token--cache-writes",
+      "label": "Cache writes (30 min / 12 hr)",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-write token'",
+      "attribution": "exact",
+      "products": [
+        "openai-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-write-token"
+      ],
+      "salt": "c8988c8c270509fc880f3253d62a0ac2"
+    },
+    {
+      "id": "container-session--per-20-minute-session-per-container",
+      "label": "per 20-minute session per container",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Container session'",
+      "attribution": "exact",
+      "products": [
+        "openai-agentkit",
+        "openai-agents-api",
+        "openai-responses-api"
+      ],
+      "layer": "L1,L6,L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:container-session"
+      ],
+      "salt": "8a5c951d8a720923a132a058c1a6377d"
+    },
+    {
+      "id": "evaluation--probe",
+      "label": "probe",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Evaluation'",
+      "attribution": "exact",
+      "products": [
+        "promptfoo"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:evaluation"
+      ],
+      "salt": "7a3c2b7124c47f6b2ed953ad7fc9f345"
+    },
+    {
+      "id": "gb-month-gb-day-of-files-or-vectors--file-search-storage",
+      "label": "File search Storage",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'GB-month / GB-day of files or vectors'",
+      "attribution": "exact",
+      "products": [
+        "openai-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-month-gb-day-of-files-or-vectors"
+      ],
+      "salt": "016019962dbf6a2f7b192191304f4abf"
+    },
+    {
+      "id": "input-token--base-input-tokens",
+      "label": "Base input tokens",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "openai-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "cbd68a304b65bea36fea022aeca96e60"
+    },
+    {
+      "id": "input-token--cache-miss",
+      "label": "CACHE MISS",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "openai-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "ee8cb13cf12d94b4f90f2ebbd9e87520"
+    },
+    {
+      "id": "input-token--input",
+      "label": "Input",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "openai-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "2af26d397208ab427a1a2e26be12414a"
+    },
+    {
+      "id": "input-token--input-price",
+      "label": "Input price",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "openai-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "2bca3765d272844e9d1b808ccedb75f2"
+    },
+    {
+      "id": "retrieval-call--file-search-tool-call",
+      "label": "File search Tool call",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Retrieval call'",
+      "attribution": "exact",
+      "products": [
+        "openai-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:retrieval-call"
+      ],
+      "salt": "c5c20a50384bcd9c1c213cc5c6189e43"
+    },
+    {
+      "id": "search-request--web-search",
+      "label": "Web search",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Search request'",
+      "attribution": "exact",
+      "products": [
+        "openai-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:search-request"
+      ],
+      "salt": "81dc00418c6acb655698e5e6a856c6df"
+    },
+    {
+      "id": "team-seat-month-with-a-minimum--granted-seat",
+      "label": "granted seat",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Team seat-month with a minimum'",
+      "attribution": "exact",
+      "products": [
+        "chatgpt"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:team-seat-month-with-a-minimum"
+      ],
+      "salt": "4d68e652dca26025c2b84262eb6462d2"
+    },
+    {
+      "id": "tokens-repriced-in-a-platform-unit--credits",
+      "label": "Credits",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Tokens repriced in a platform unit'",
+      "attribution": "exact",
+      "products": [
+        "openai-codex"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tokens-repriced-in-a-platform-unit"
+      ],
+      "salt": "408c34e72be6fb261b92e65e10eb9a24"
+    }
+  ]
+}

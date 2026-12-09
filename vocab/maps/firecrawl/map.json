@@ -1,0 +1,53 @@
+{
+  "owner": "firecrawl",
+  "nodes": [
+    {
+      "id": "browser-time--browser-minute",
+      "label": "browser minute",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Browser time'",
+      "attribution": "exact",
+      "products": [
+        "firecrawl"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:browser-time"
+      ],
+      "salt": "116d317ade5f1ce4633d6d2a11d3174d"
+    },
+    {
+      "id": "credit-per-operation--credits",
+      "label": "credits",
+      "sumo": "CurrencyMeasure",
+      "content": "Word on the pricing page for the meter 'Credit per operation'",
+      "attribution": "exact",
+      "products": [
+        "firecrawl"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:credit-per-operation"
+      ],
+      "salt": "1cdd7283009ae9a51acb21bd61b44e72"
+    },
+    {
+      "id": "page--page",
+      "label": "page",
+      "sumo": "DataTransfer",
+      "content": "Word on the pricing page for the meter 'Page'",
+      "attribution": "exact",
+      "products": [
+        "firecrawl"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:page"
+      ],
+      "salt": "acb40e88328f841438545d07dafbbe2d"
+    }
+  ]
+}

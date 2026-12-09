@@ -1,0 +1,13 @@
+ok   baseline (no sabotage) stays green                     -> green (expected green)
+ok   change a vendor word's label                           -> red (expected red)
+ok   change a meter definition                              -> red (expected red)
+ok   retag a word with a SUMO term not pinned               -> red (expected red)
+ok   add an unknown field to a word                         -> red (expected red)
+ok   drop one word from a vendor map                        -> red (expected red)
+ok   edit the pinned SUMO term list                         -> red (expected red)
+ok   one-sided link (meter forgets a word)                  -> red (expected red)
+ok   plant one word on two meters (ambiguity must change)   -> red (expected red)
+ok   rewrite index.json top_root                            -> red (expected red)
+ok   rebuild from the glossary is byte-identical            -> same (expected same)
+ok   rebuild after editing a glossary row differs           -> differs (expected differs)
+every row as expected

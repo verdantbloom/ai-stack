@@ -1,0 +1,53 @@
+{
+  "owner": "agno-agi",
+  "nodes": [
+    {
+      "id": "team-seat-month-with-a-minimum--seat",
+      "label": "seat",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Team seat-month with a minimum'",
+      "attribution": "group",
+      "products": [
+        "agno"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:team-seat-month-with-a-minimum"
+      ],
+      "salt": "14d361eacb203b4a0c0c914b5e8bf36b"
+    },
+    {
+      "id": "team-seat-month-with-a-minimum--team-member",
+      "label": "team member",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Team seat-month with a minimum'",
+      "attribution": "group",
+      "products": [
+        "agno"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:team-seat-month-with-a-minimum"
+      ],
+      "salt": "a11f876ab354bfa9761ba34c9cb81df1"
+    },
+    {
+      "id": "team-seat-month-with-a-minimum--user",
+      "label": "user",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Team seat-month with a minimum'",
+      "attribution": "group",
+      "products": [
+        "agno"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:team-seat-month-with-a-minimum"
+      ],
+      "salt": "59a830d5f6e4730e890f442799c17368"
+    }
+  ]
+}

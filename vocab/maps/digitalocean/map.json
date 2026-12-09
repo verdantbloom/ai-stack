@@ -1,0 +1,37 @@
+{
+  "owner": "digitalocean",
+  "nodes": [
+    {
+      "id": "tool-invocation--action-gateway",
+      "label": "Action Gateway",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Tool invocation'",
+      "attribution": "exact",
+      "products": [
+        "digitalocean-managed-agents"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tool-invocation"
+      ],
+      "salt": "d8fde70b5a68e804ed079c5513bda833"
+    },
+    {
+      "id": "vcpu-second-vcpu-hour-active--harness-runtime-cpu",
+      "label": "Harness Runtime CPU",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'vCPU-second / vCPU-hour, active'",
+      "attribution": "exact",
+      "products": [
+        "digitalocean-managed-agents"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:vcpu-second-vcpu-hour-active"
+      ],
+      "salt": "32811b00b8a3ab3b95f8b7ed4f055e05"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "owner": "fireworks-ai",
+  "nodes": [
+    {
+      "id": "cache-read-token--cache-hit",
+      "label": "CACHE HIT",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "fireworks-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "e7e8679c016e4440f9a9bea3451ca890"
+    },
+    {
+      "id": "cache-read-token--cache-hits-and-refreshes",
+      "label": "Cache hits and refreshes",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "fireworks-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "688e54a50fefe0c0063fb3320dc38c32"
+    },
+    {
+      "id": "cache-read-token--cached-input",
+      "label": "Cached input",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "fireworks-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "ca2c214f526d78461c15eeeed575bd25"
+    },
+    {
+      "id": "cache-read-token--context-caching-price",
+      "label": "Context caching price",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "fireworks-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "cf0198121d4207e2fc7ac54eb4e3df3f"
+    },
+    {
+      "id": "cache-read-token--unknown",
+      "label": "(cached)",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "fireworks-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "d625a456de5ffc13270ca37df486a91d"
+    },
+    {
+      "id": "fine-tuning-token--serverless-training-api",
+      "label": "Serverless Training API",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Fine-tuning token'",
+      "attribution": "group",
+      "products": [
+        "fireworks-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:fine-tuning-token"
+      ],
+      "salt": "4b438dd06de54832435625e671d5cf7b"
+    },
+    {
+      "id": "fine-tuning-token--supervised-fine-tuning",
+      "label": "Supervised Fine-Tuning",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Fine-tuning token'",
+      "attribution": "group",
+      "products": [
+        "fireworks-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:fine-tuning-token"
+      ],
+      "salt": "1c61e80837b3270ecff6bbb954659c42"
+    },
+    {
+      "id": "gpu-second--per-gpu-hour",
+      "label": "per GPU-hour",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU-second (serverless)'",
+      "attribution": "group",
+      "products": [
+        "fireworks-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-second"
+      ],
+      "salt": "7edaa5694c042778d3a746ab3e828feb"
+    },
+    {
+      "id": "gpu-second--per-gpu-second",
+      "label": "per GPU-second",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU-second (serverless)'",
+      "attribution": "group",
+      "products": [
+        "fireworks-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-second"
+      ],
+      "salt": "149f32ed1dfa236495511e6155c5136f"
+    },
+    {
+      "id": "provisioned-model-capacity--reserved-throughput",
+      "label": "Reserved Throughput",
+      "sumo": "Contract",
+      "content": "Word on the pricing page for the meter 'Provisioned model capacity'",
+      "attribution": "exact",
+      "products": [
+        "fireworks-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:provisioned-model-capacity"
+      ],
+      "salt": "78db4501303d80188def4b70a3ad1862"
+    }
+  ]
+}

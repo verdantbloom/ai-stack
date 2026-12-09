@@ -1,0 +1,21 @@
+{
+  "owner": "nebius",
+  "nodes": [
+    {
+      "id": "credit-per-operation--api-credit",
+      "label": "API credit",
+      "sumo": "CurrencyMeasure",
+      "content": "Word on the pricing page for the meter 'Credit per operation'",
+      "attribution": "exact",
+      "products": [
+        "tavily"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:credit-per-operation"
+      ],
+      "salt": "51fe3b4bdd4bb0cfd2cdaf4c5429ab02"
+    }
+  ]
+}

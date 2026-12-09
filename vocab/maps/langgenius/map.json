@@ -1,0 +1,37 @@
+{
+  "owner": "langgenius",
+  "nodes": [
+    {
+      "id": "credit-per-operation--message-credits",
+      "label": "message credits",
+      "sumo": "CurrencyMeasure",
+      "content": "Word on the pricing page for the meter 'Credit per operation'",
+      "attribution": "exact",
+      "products": [
+        "dify"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:credit-per-operation"
+      ],
+      "salt": "02d26a973fe5d7d22ba09709029c8051"
+    },
+    {
+      "id": "message--message-credits",
+      "label": "message credits",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Message'",
+      "attribution": "exact",
+      "products": [
+        "dify"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:message"
+      ],
+      "salt": "a7b47a387098e65304a998f98e24250a"
+    }
+  ]
+}

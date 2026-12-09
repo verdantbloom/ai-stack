@@ -1,0 +1,85 @@
+{
+  "owner": "temporal-technologies",
+  "nodes": [
+    {
+      "id": "plan-minimum--greater-of-500-mo-or-10-of-usage-spend",
+      "label": "Greater of $500/mo or 10% of Usage Spend",
+      "sumo": "Contract",
+      "content": "Word on the pricing page for the meter 'Plan minimum'",
+      "attribution": "group",
+      "products": [
+        "temporal"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:plan-minimum"
+      ],
+      "salt": "97817bb7b0dfd0ed951c04262f52b7ab"
+    },
+    {
+      "id": "plan-minimum--minimum-usage",
+      "label": "minimum usage",
+      "sumo": "Contract",
+      "content": "Word on the pricing page for the meter 'Plan minimum'",
+      "attribution": "group",
+      "products": [
+        "temporal"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:plan-minimum"
+      ],
+      "salt": "124d96fe32f1e66a5efc2a83b793cef9"
+    },
+    {
+      "id": "step-level-execution--action",
+      "label": "Action",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Step-level execution'",
+      "attribution": "exact",
+      "products": [
+        "temporal"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:step-level-execution"
+      ],
+      "salt": "91c9012dc1a2f22efee2fd28ff13fec6"
+    },
+    {
+      "id": "workflow-history-gb-hour--active-storage-gbh",
+      "label": "Active Storage GBh",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Workflow history GB-hour'",
+      "attribution": "exact",
+      "products": [
+        "temporal"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:workflow-history-gb-hour"
+      ],
+      "salt": "c29c390412272b2e76af61dfa4a37845"
+    },
+    {
+      "id": "workflow-history-gb-hour--retained-storage-gbh",
+      "label": "Retained Storage GBh",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Workflow history GB-hour'",
+      "attribution": "exact",
+      "products": [
+        "temporal"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:workflow-history-gb-hour"
+      ],
+      "salt": "de42041dc1684198546bad0099b725ca"
+    }
+  ]
+}

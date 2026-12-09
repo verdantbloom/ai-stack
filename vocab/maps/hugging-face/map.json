@@ -1,0 +1,37 @@
+{
+  "owner": "hugging-face",
+  "nodes": [
+    {
+      "id": "plan-fee-with-included-usage--included-inference-credits",
+      "label": "included inference credits",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Plan fee with included usage'",
+      "attribution": "exact",
+      "products": [
+        "hf-inference-providers"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:plan-fee-with-included-usage"
+      ],
+      "salt": "c11dab5e627e2366238d524856b99695"
+    },
+    {
+      "id": "repo-storage-tb-month--per-tb-month",
+      "label": "per TB-month",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Repo storage TB-month'",
+      "attribution": "exact",
+      "products": [
+        "hugging-face-hub"
+      ],
+      "layer": "L9",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:repo-storage-tb-month"
+      ],
+      "salt": "b826f0bde83942580a230dec3ed46922"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "owner": "lambda",
+  "nodes": [
+    {
+      "id": "gpu-instance-hour--on-demand",
+      "label": "On-Demand",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU instance-hour'",
+      "attribution": "group",
+      "products": [
+        "lambda-cloud"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-instance-hour"
+      ],
+      "salt": "5ed08582844e4a698024790ca2102458"
+    },
+    {
+      "id": "gpu-instance-hour--price-gpu-hr",
+      "label": "Price/GPU/hr",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU instance-hour'",
+      "attribution": "group",
+      "products": [
+        "lambda-cloud"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-instance-hour"
+      ],
+      "salt": "aed46cb8474d0768db5a6d9630a3019d"
+    },
+    {
+      "id": "gpu-instance-hour--vm-hour",
+      "label": "VM hour",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU instance-hour'",
+      "attribution": "group",
+      "products": [
+        "lambda-cloud"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-instance-hour"
+      ],
+      "salt": "8ee7f2f899b046e72549f11cdd61cb35"
+    }
+  ]
+}

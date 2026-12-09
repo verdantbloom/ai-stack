@@ -1,0 +1,37 @@
+{
+  "owner": "composio",
+  "nodes": [
+    {
+      "id": "tool-invocation--tool-call",
+      "label": "tool call",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Tool invocation'",
+      "attribution": "exact",
+      "products": [
+        "composio"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tool-invocation"
+      ],
+      "salt": "c5955563af8f43a6141a7e0044192c98"
+    },
+    {
+      "id": "tool-invocation--trigger-event",
+      "label": "trigger event",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Tool invocation'",
+      "attribution": "exact",
+      "products": [
+        "composio"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tool-invocation"
+      ],
+      "salt": "30bf10eceb4a73a8d29b67499396f2f1"
+    }
+  ]
+}

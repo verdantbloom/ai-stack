@@ -1,0 +1,1342 @@
+{
+  "owner": "ai-stack",
+  "nodes": [
+    {
+      "id": "agent-compute-unit",
+      "label": "Agent compute unit",
+      "sumo": "TimeDuration",
+      "content": "A vendor's bundle of VM time, model use and tooling for a coding agent.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "cognition:agent-compute-unit--acu"
+      ],
+      "salt": "7c24bb7aa23d4064f9c35eb301c2c70d"
+    },
+    {
+      "id": "agent-session-minute",
+      "label": "Agent-session minute (voice)",
+      "sumo": "TimeDuration",
+      "content": "Minutes a voice agent is connected to a room.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "daily:agent-session-minute--active-agent-minute",
+        "daily:agent-session-minute--reserved-minute",
+        "livekit:agent-session-minute--agent-session-minutes"
+      ],
+      "salt": "06feb83d70d3129bc6e29c14d791f512"
+    },
+    {
+      "id": "block-volume-gb-month",
+      "label": "Block / volume GB-month",
+      "sumo": "DigitalData",
+      "content": "Disks attached to a machine; keep billing when the machine is stopped.",
+      "family": "5. Stored data",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "coreweave:block-volume-gb-month--filesystem",
+        "coreweave:block-volume-gb-month--network-volume",
+        "coreweave:block-volume-gb-month--volume-disk",
+        "coreweave:block-volume-gb-month--volumes",
+        "microsoft:block-volume-gb-month--filesystem",
+        "microsoft:block-volume-gb-month--network-volume",
+        "microsoft:block-volume-gb-month--volume-disk",
+        "microsoft:block-volume-gb-month--volumes",
+        "modal-labs:block-volume-gb-month--filesystem",
+        "modal-labs:block-volume-gb-month--network-volume",
+        "modal-labs:block-volume-gb-month--volume-disk",
+        "modal-labs:block-volume-gb-month--volumes",
+        "runpod:block-volume-gb-month--filesystem",
+        "runpod:block-volume-gb-month--network-volume",
+        "runpod:block-volume-gb-month--volume-disk",
+        "runpod:block-volume-gb-month--volumes"
+      ],
+      "salt": "9855700a330fac45907cdaa8ab9427e3"
+    },
+    {
+      "id": "browser-time",
+      "label": "Browser time",
+      "sumo": "TimeDuration",
+      "content": "Time a hosted browser is open.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "aws:browser-time--browser-tool",
+        "browserbase:browser-time--browser-hour",
+        "firecrawl:browser-time--browser-minute"
+      ],
+      "salt": "44f4dee431227c771a4c2d61b16de7f0"
+    },
+    {
+      "id": "cache-read-token",
+      "label": "Cache-read token",
+      "sumo": "InformationMeasure",
+      "content": "An input token served from a prompt cache at a discount. Discount size differs by vendor and model; one vendor found bills cache reads at the full input rate (Cerebras).",
+      "family": "1. Tokens",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "anthropic:cache-read-token--cache-hit",
+        "anthropic:cache-read-token--cache-hits-and-refreshes",
+        "anthropic:cache-read-token--cached-input",
+        "anthropic:cache-read-token--context-caching-price",
+        "anthropic:cache-read-token--unknown",
+        "aws:cache-read-token--cache-hit",
+        "aws:cache-read-token--cache-hits-and-refreshes",
+        "aws:cache-read-token--cached-input",
+        "aws:cache-read-token--context-caching-price",
+        "aws:cache-read-token--unknown",
+        "deepseek:cache-read-token--cache-hit",
+        "deepseek:cache-read-token--cache-hits-and-refreshes",
+        "deepseek:cache-read-token--cached-input",
+        "deepseek:cache-read-token--context-caching-price",
+        "deepseek:cache-read-token--unknown",
+        "fireworks-ai:cache-read-token--cache-hit",
+        "fireworks-ai:cache-read-token--cache-hits-and-refreshes",
+        "fireworks-ai:cache-read-token--cached-input",
+        "fireworks-ai:cache-read-token--context-caching-price",
+        "fireworks-ai:cache-read-token--unknown",
+        "google:cache-read-token--cache-hit",
+        "google:cache-read-token--cache-hits-and-refreshes",
+        "google:cache-read-token--cached-input",
+        "google:cache-read-token--context-caching-price",
+        "google:cache-read-token--unknown",
+        "groq:cache-read-token--cache-hit",
+        "groq:cache-read-token--cache-hits-and-refreshes",
+        "groq:cache-read-token--cached-input",
+        "groq:cache-read-token--context-caching-price",
+        "groq:cache-read-token--unknown",
+        "microsoft:cache-read-token--cache-hit",
+        "microsoft:cache-read-token--cache-hits-and-refreshes",
+        "microsoft:cache-read-token--cached-input",
+        "microsoft:cache-read-token--context-caching-price",
+        "microsoft:cache-read-token--unknown",
+        "mistral-ai:cache-read-token--cache-hit",
+        "mistral-ai:cache-read-token--cache-hits-and-refreshes",
+        "mistral-ai:cache-read-token--cached-input",
+        "mistral-ai:cache-read-token--context-caching-price",
+        "mistral-ai:cache-read-token--unknown",
+        "openai:cache-read-token--cache-hit",
+        "openai:cache-read-token--cache-hits-and-refreshes",
+        "openai:cache-read-token--cached-input",
+        "openai:cache-read-token--context-caching-price",
+        "openai:cache-read-token--unknown",
+        "together-ai:cache-read-token--cache-hit",
+        "together-ai:cache-read-token--cache-hits-and-refreshes",
+        "together-ai:cache-read-token--cached-input",
+        "together-ai:cache-read-token--context-caching-price",
+        "together-ai:cache-read-token--unknown"
+      ],
+      "salt": "7cd7970b5744a86c29fcdad0585ce052"
+    },
+    {
+      "id": "cache-storage",
+      "label": "Cache storage (token-hour)",
+      "sumo": "InformationMeasure",
+      "content": "Tokens held in an explicit cache, billed per hour held.",
+      "family": "1. Tokens",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "google:cache-storage--1-00-1-000-000-tokens-per-hour"
+      ],
+      "salt": "509e36ec410d81d9307cea09907d9a80"
+    },
+    {
+      "id": "cache-write-token",
+      "label": "Cache-write token",
+      "sumo": "InformationMeasure",
+      "content": "An input token written into the cache, billed above the normal input rate, with a price per lifetime.",
+      "family": "1. Tokens",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "anthropic:cache-write-token--5m-cache-writes-1h-cache-writes",
+        "google:cache-write-token--cache-writes",
+        "openai:cache-write-token--cache-writes"
+      ],
+      "salt": "6b8da168e69f14b9cf265c9905effe2e"
+    },
+    {
+      "id": "capacity-reservation",
+      "label": "Capacity reservation",
+      "sumo": "Contract",
+      "content": "A dated block of GPUs paid up front.",
+      "family": "9. Commitments and reservations",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "runpod:capacity-reservation--instant-clusters",
+        "runpod:capacity-reservation--reserved-clusters"
+      ],
+      "salt": "058c9e89cf9a3eee843632e3acde08a2"
+    },
+    {
+      "id": "chip-hour",
+      "label": "Chip-hour",
+      "sumo": "TimeDuration",
+      "content": "An hour of one cloud-only accelerator.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "google:chip-hour--per-chip-hour"
+      ],
+      "salt": "38ae9ca69366e23bdfe17f68508dc83a"
+    },
+    {
+      "id": "committed-baseline",
+      "label": "Committed baseline",
+      "sumo": "Contract",
+      "content": "A discounted rate for a base level of agent runtime you promise to use.",
+      "family": "9. Commitments and reservations",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "aws:committed-baseline--committed-baseline"
+      ],
+      "salt": "0dda7e6e6b78c7bc5b9cc636c3f9696a"
+    },
+    {
+      "id": "company-size-threshold",
+      "label": "Company-size threshold",
+      "sumo": "License",
+      "content": "Free below an employee and revenue limit, paid seats above.",
+      "family": "10. Licences, royalties and purchases",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "b79f993a1901f6a10d2ece4118202e55"
+    },
+    {
+      "id": "compute-commitment",
+      "label": "Compute commitment",
+      "sumo": "Contract",
+      "content": "A 1- or 3-year promise in exchange for a lower hourly rate.",
+      "family": "9. Commitments and reservations",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "coreweave:compute-commitment--up-to-60",
+        "microsoft:compute-commitment--up-to-60"
+      ],
+      "salt": "9eba7e7abdc18f2a66cf9bd51d08e70a"
+    },
+    {
+      "id": "container-session",
+      "label": "Container session",
+      "sumo": "TimeDuration",
+      "content": "A fixed block of sandbox time, billed per block or per minute with a minimum.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "anthropic:container-session--container-hour",
+        "anthropic:container-session--per-hour-per-container",
+        "microsoft:container-session--code-interpreter",
+        "openai:container-session--per-20-minute-session-per-container",
+        "together-ai:container-session--per-session"
+      ],
+      "salt": "48323abaa33c01710ebeab3d444d60d2"
+    },
+    {
+      "id": "contract-price-per-gb",
+      "label": "Contract price per GB",
+      "sumo": "License",
+      "content": "Memory sold under supply contracts, not at a list price.",
+      "family": "10. Licences, royalties and purchases",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "fe90c17e1e2325d94ad207331ee3482e"
+    },
+    {
+      "id": "control-plane-cluster-hour",
+      "label": "Control-plane cluster-hour",
+      "sumo": "TimeDuration",
+      "content": "An hour of a managed Kubernetes control plane, with zero nodes or many.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "a8588415a50d3a33d20fe9b0900c2be6"
+    },
+    {
+      "id": "conversation-resolution",
+      "label": "Conversation / resolution",
+      "sumo": "ComputerProcess",
+      "content": "One conversation or resolved case, whatever it took inside.",
+      "family": "4. Executions and steps",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "salesforce:conversation-resolution--conversations",
+        "salesforce:conversation-resolution--help-agent-resolutions",
+        "servicenow:conversation-resolution--assist"
+      ],
+      "salt": "8a2cd6ddcfe490230d3a0be4204f17ff"
+    },
+    {
+      "id": "credential-request",
+      "label": "Credential request",
+      "sumo": "ComputerProcess",
+      "content": "One token or API-key fetch from a managed identity service.",
+      "family": "3. Requests and calls",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "aws:credential-request--identity"
+      ],
+      "salt": "8b480daeb7f589b42994f076f2969fc7"
+    },
+    {
+      "id": "credit-pegged-to-money",
+      "label": "Credit pegged to money",
+      "sumo": "CurrencyMeasure",
+      "content": "\"1 AI credit = $0.01 USD\" from token use; \"1,000 credits = $1\"; \"LSU\" where 1 LSU = $1.00",
+      "family": "8. Abstract units (a vendor currency)",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "99c359568b6fe3ad98efe912213419fd"
+    },
+    {
+      "id": "credit-per-action",
+      "label": "Credit per action",
+      "sumo": "CurrencyMeasure",
+      "content": "a fixed number per agent action",
+      "family": "8. Abstract units (a vendor currency)",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "relevance-ai:credit-per-action--action",
+        "relevance-ai:credit-per-action--vendor-credit",
+        "salesforce:credit-per-action--flex-credits"
+      ],
+      "salt": "420b6500a7275274e698a940818d83e5"
+    },
+    {
+      "id": "credit-per-operation",
+      "label": "Credit per operation",
+      "sumo": "CurrencyMeasure",
+      "content": "search, crawl, parse or memory operations at a table of credits each",
+      "family": "8. Abstract units (a vendor currency)",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "firecrawl:credit-per-operation--credits",
+        "langgenius:credit-per-operation--message-credits",
+        "nebius:credit-per-operation--api-credit",
+        "perplexity:credit-per-operation--computer-credits",
+        "zep-ai:credit-per-operation--credits"
+      ],
+      "salt": "1bbd01f0f4252ef4218527a278800c79"
+    },
+    {
+      "id": "data-scanned",
+      "label": "Data scanned",
+      "sumo": "DataTransfer",
+      "content": "Bytes a query touched.",
+      "family": "6. Data moved or processed",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "chroma-core:data-scanned--tib-queried"
+      ],
+      "salt": "aaa86407d91ab978ab77137cc2f2a7c6"
+    },
+    {
+      "id": "definition-tokens",
+      "label": "Definition tokens (L2)",
+      "sumo": "InformationMeasure",
+      "content": "Tokens an agent-definition file adds to every request: skill metadata, CLAUDE.md, plugin descriptions, MCP tool lists.",
+      "family": "1. Tokens",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "76ddb6cd633335869c51b01fc0e66436"
+    },
+    {
+      "id": "deployment-uptime",
+      "label": "Deployment uptime",
+      "sumo": "TimeDuration",
+      "content": "Hours a deployment (runtime plus its database) exists, used or not.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "databricks:deployment-uptime--ai-search-unit",
+        "langchain:deployment-uptime--dedicated"
+      ],
+      "salt": "315e588a9901d01802ac459957e291bd"
+    },
+    {
+      "id": "developer-programme-membership",
+      "label": "Developer-programme membership",
+      "sumo": "License",
+      "content": "A yearly fee to distribute on a platform.",
+      "family": "10. Licences, royalties and purchases",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "2fad5375f73bdc9acc96f3ab5785f292"
+    },
+    {
+      "id": "dollar-credits",
+      "label": "Dollar credits",
+      "sumo": "CurrencyMeasure",
+      "content": "prepaid or included dollars that expire",
+      "family": "8. Abstract units (a vendor currency)",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "9ad32fe41728a3c18629570d667c88b7"
+    },
+    {
+      "id": "electricity",
+      "label": "Electricity",
+      "sumo": "License",
+      "content": "Your own meter: watts times hours times your tariff.",
+      "family": "10. Licences, royalties and purchases",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "d22d9ae0640d4733d93b1bfcadd4f324"
+    },
+    {
+      "id": "evaluation",
+      "label": "Evaluation",
+      "sumo": "ComputerProcess",
+      "content": "One score, probe or eval run.",
+      "family": "4. Executions and steps",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "braintrust-data:evaluation--scores",
+        "openai:evaluation--probe"
+      ],
+      "salt": "e4a587c5d5219285f60d3b1230b29808"
+    },
+    {
+      "id": "fine-tuning-token",
+      "label": "Fine-tuning token",
+      "sumo": "InformationMeasure",
+      "content": "Tokens processed in a training job, often with a per-job minimum.",
+      "family": "1. Tokens",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "fireworks-ai:fine-tuning-token--serverless-training-api",
+        "fireworks-ai:fine-tuning-token--supervised-fine-tuning",
+        "together-ai:fine-tuning-token--serverless-training-api",
+        "together-ai:fine-tuning-token--supervised-fine-tuning"
+      ],
+      "salt": "9bb5027685769b9809de9fc67b4fcdf3"
+    },
+    {
+      "id": "flat-team-fee",
+      "label": "Flat team fee",
+      "sumo": "ServiceContract",
+      "content": "One price for the team, credited to a shared usage pool.",
+      "family": "7. Seats and plans",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "dcf594e2335d810736c77f246c3d3c6c"
+    },
+    {
+      "id": "free-of-charge-proprietary-licence",
+      "label": "Free-of-charge proprietary licence",
+      "sumo": "License",
+      "content": "No fee, but use is tied to the vendor's hardware or platform.",
+      "family": "10. Licences, royalties and purchases",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "nvidia:free-of-charge-proprietary-licence--only-for-use-in-systems-with-nvidia-gpus"
+      ],
+      "salt": "2f5ce422cd39d4246a015b002ab36471"
+    },
+    {
+      "id": "gateway-request",
+      "label": "Gateway request",
+      "sumo": "ComputerProcess",
+      "content": "One request passing through a model gateway (logged, cached or routed).",
+      "family": "3. Requests and calls",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "portkey:gateway-request--requests-per-month",
+        "vercel:gateway-request--per-1-000-requests"
+      ],
+      "salt": "bc91725582d94e764ad416a014c066b8"
+    },
+    {
+      "id": "gb-month-gb-day-of-files-or-vectors",
+      "label": "GB-month / GB-day of files or vectors",
+      "sumo": "DigitalData",
+      "content": "Data held in a vendor store, billed whether queried or not. Note the unit: per day is about 30 times per month.",
+      "family": "5. Stored data",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "chroma-core:gb-month-gb-day-of-files-or-vectors--gb-month",
+        "chroma-core:gb-month-gb-day-of-files-or-vectors--gib-month",
+        "google:gb-month-gb-day-of-files-or-vectors--agent-storage",
+        "microsoft:gb-month-gb-day-of-files-or-vectors--file-search-storage",
+        "milvus-io:gb-month-gb-day-of-files-or-vectors--gb-month",
+        "milvus-io:gb-month-gb-day-of-files-or-vectors--gib-month",
+        "openai:gb-month-gb-day-of-files-or-vectors--file-search-storage",
+        "oracle:gb-month-gb-day-of-files-or-vectors--knowledge-base-storage",
+        "pinecone:gb-month-gb-day-of-files-or-vectors--gb-month",
+        "pinecone:gb-month-gb-day-of-files-or-vectors--gib-month",
+        "run-llama:gb-month-gb-day-of-files-or-vectors--100-credits-gb-day",
+        "snowflake:gb-month-gb-day-of-files-or-vectors--cortex-search",
+        "weaviate:gb-month-gb-day-of-files-or-vectors--gb-month",
+        "weaviate:gb-month-gb-day-of-files-or-vectors--gib-month"
+      ],
+      "salt": "9e324a8bf27a80cec701f73bd3182b0e"
+    },
+    {
+      "id": "gb-second-gb-hour-of-memory",
+      "label": "GB-second / GB-hour of memory",
+      "sumo": "TimeDuration",
+      "content": "Memory allocated (or peak used) over time. Usually keeps billing while the CPU meter is at zero.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "cloudflare:gb-second-gb-hour-of-memory--gb-s",
+        "daytona:gb-second-gb-hour-of-memory--gib-h",
+        "e2b:gb-second-gb-hour-of-memory--agent-memory",
+        "e2b:gb-second-gb-hour-of-memory--gib-second",
+        "e2b:gb-second-gb-hour-of-memory--harness-runtime-memory",
+        "e2b:gb-second-gb-hour-of-memory--memory",
+        "e2b:gb-second-gb-hour-of-memory--runtime-v2-memory",
+        "modal-labs:gb-second-gb-hour-of-memory--memory"
+      ],
+      "salt": "38fb4c8942176433193feed6fa779c73"
+    },
+    {
+      "id": "gpu-instance-hour",
+      "label": "GPU instance-hour",
+      "sumo": "TimeDuration",
+      "content": "An hour of a whole GPU machine (per-second or per-minute billing, sometimes a minimum).",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "aws:gpu-instance-hour--on-demand",
+        "aws:gpu-instance-hour--price-gpu-hr",
+        "aws:gpu-instance-hour--vm-hour",
+        "coreweave:gpu-instance-hour--on-demand",
+        "coreweave:gpu-instance-hour--price-gpu-hr",
+        "coreweave:gpu-instance-hour--vm-hour",
+        "google:gpu-instance-hour--on-demand",
+        "google:gpu-instance-hour--price-gpu-hr",
+        "google:gpu-instance-hour--vm-hour",
+        "lambda:gpu-instance-hour--on-demand",
+        "lambda:gpu-instance-hour--price-gpu-hr",
+        "lambda:gpu-instance-hour--vm-hour",
+        "microsoft:gpu-instance-hour--on-demand",
+        "microsoft:gpu-instance-hour--price-gpu-hr",
+        "microsoft:gpu-instance-hour--vm-hour"
+      ],
+      "salt": "e28217f05c840588f4a3da12eeac11ad"
+    },
+    {
+      "id": "gpu-second",
+      "label": "GPU-second (serverless)",
+      "sumo": "TimeDuration",
+      "content": "A second of GPU while your container runs, including cold start and the keep-alive tail.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "fireworks-ai:gpu-second--per-gpu-hour",
+        "fireworks-ai:gpu-second--per-gpu-second",
+        "modal-labs:gpu-second--gpu-tasks",
+        "ray-project:gpu-second--ac-hr",
+        "together-ai:gpu-second--per-gpu-hour",
+        "together-ai:gpu-second--per-gpu-second"
+      ],
+      "salt": "0594e86a2d33b1b1e0e22d91ccb3bbdd"
+    },
+    {
+      "id": "grounding-request",
+      "label": "Grounding request",
+      "sumo": "ComputerProcess",
+      "content": "One model request that used the vendor's search or map index.",
+      "family": "3. Requests and calls",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "google:grounding-request--grounding-with-google-search-maps-your-data"
+      ],
+      "salt": "8fcae521d6cee9fa4d0ec5d42b1ec9c9"
+    },
+    {
+      "id": "individual-seat-month",
+      "label": "Individual seat-month",
+      "sumo": "ServiceContract",
+      "content": "One person, one month, with an allowance that is usually not published in tokens.",
+      "family": "7. Seats and plans",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "984ec33d371f9fe65b8a9ffae225eb11"
+    },
+    {
+      "id": "input-token",
+      "label": "Input token",
+      "sumo": "InformationMeasure",
+      "content": "One token of prompt sent to the model: system prompt, history, tool definitions, tool results, documents. Billed on every request, so a long conversation re-bills its history each turn unless cached.",
+      "family": "1. Tokens",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "anthropic:input-token--base-input-tokens",
+        "anthropic:input-token--cache-miss",
+        "anthropic:input-token--input",
+        "anthropic:input-token--input-price",
+        "deepseek:input-token--base-input-tokens",
+        "deepseek:input-token--cache-miss",
+        "deepseek:input-token--input",
+        "deepseek:input-token--input-price",
+        "google:input-token--base-input-tokens",
+        "google:input-token--cache-miss",
+        "google:input-token--input",
+        "google:input-token--input-price",
+        "ollama:input-token--base-input-tokens",
+        "ollama:input-token--cache-miss",
+        "ollama:input-token--input",
+        "ollama:input-token--input-price",
+        "openai:input-token--base-input-tokens",
+        "openai:input-token--cache-miss",
+        "openai:input-token--input",
+        "openai:input-token--input-price"
+      ],
+      "salt": "acaf95b9d73b5991620c4b38145e70f7"
+    },
+    {
+      "id": "internet-egress",
+      "label": "Internet egress",
+      "sumo": "DataTransfer",
+      "content": "Gigabytes sent out of the cloud.",
+      "family": "6. Data moved or processed",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "microsoft:internet-egress--data-transfer-out",
+        "modal-labs:internet-egress--data-transfer-out"
+      ],
+      "salt": "9877bc1b54d0d784e95476752a9f9b4e"
+    },
+    {
+      "id": "isa-ip-licence-and-per-chip-royalty",
+      "label": "ISA / IP licence and per-chip royalty",
+      "sumo": "License",
+      "content": "An upfront licence plus a royalty per chip shipped; amounts mostly unpublished.",
+      "family": "10. Licences, royalties and purchases",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "3a0f6ce9994080c2b76f6004051b256b"
+    },
+    {
+      "id": "management-fee",
+      "label": "Management fee",
+      "sumo": "Contract",
+      "content": "A fee on top of machines you already pay for.",
+      "family": "9. Commitments and reservations",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "aws:management-fee--runtime-instances"
+      ],
+      "salt": "ef4e7ccd2b1fdb692b56f1f50c94d549"
+    },
+    {
+      "id": "media-unit",
+      "label": "Media unit",
+      "sumo": "DataTransfer",
+      "content": "Minutes of audio, characters of speech, images, seconds of video.",
+      "family": "6. Data moved or processed",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "1601877cece8eedead65cb25827ad57d"
+    },
+    {
+      "id": "memory-event-record",
+      "label": "Memory event / record",
+      "sumo": "DigitalData",
+      "content": "Each event written to agent memory (with minimum and maximum billable sizes) and each long-term record kept per month.",
+      "family": "5. Stored data",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "aws:memory-event-record--short-term-long-term-memory",
+        "google:memory-event-record--memory-bank",
+        "google:memory-event-record--sessions"
+      ],
+      "salt": "12e52f113aa6f2c341978cabfdaae69a"
+    },
+    {
+      "id": "message",
+      "label": "Message",
+      "sumo": "ComputerProcess",
+      "content": "One user or agent message, capped per plan.",
+      "family": "4. Executions and steps",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ibm:message--messages",
+        "langgenius:message--message-credits"
+      ],
+      "salt": "592340418560def405e6f31a6ade4439"
+    },
+    {
+      "id": "model-request-per-day",
+      "label": "Model request per day",
+      "sumo": "ComputerProcess",
+      "content": "A daily count of calls regardless of size.",
+      "family": "3. Requests and calls",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "google:model-request-per-day--maximum-model-requests-user-day"
+      ],
+      "salt": "429ebd44eaf0ba015b4a8ff2ba30d664"
+    },
+    {
+      "id": "node-hour",
+      "label": "Node-hour",
+      "sumo": "TimeDuration",
+      "content": "An hour of a multi-GPU node; the smallest shape is the real minimum.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "coreweave:node-hour--on-demand-price-hour"
+      ],
+      "salt": "119dfe5f607d210fc0637e943d291933"
+    },
+    {
+      "id": "one-off-unit-purchase",
+      "label": "One-off unit purchase",
+      "sumo": "License",
+      "content": "A machine, card, kit or rack bought once; for data-centre accelerators there is no public list price.",
+      "family": "10. Licences, royalties and purchases",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "72d05823e548dd3f4cd46a769affc056"
+    },
+    {
+      "id": "open-source-licence",
+      "label": "Open-source licence (no meter)",
+      "sumo": "License",
+      "content": "Free to use; the cost is the machine and the people.",
+      "family": "10. Licences, royalties and purchases",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "adcf0c53456a6278928d11d05deed110"
+    },
+    {
+      "id": "open-weight-licence-threshold",
+      "label": "Open-weight licence threshold",
+      "sumo": "License",
+      "content": "Free below a size limit (monthly active users, revenue) or outside named uses.",
+      "family": "10. Licences, royalties and purchases",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "96a4038fcde40e9b149e14117d64675d"
+    },
+    {
+      "id": "output-token",
+      "label": "Output token",
+      "sumo": "InformationMeasure",
+      "content": "One token generated. Includes reasoning (\"thinking\") tokens on the vendors that say so, even when you never see them.",
+      "family": "1. Tokens",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "5a637a80cbc8ab3f2782983b8a52e7fb"
+    },
+    {
+      "id": "page",
+      "label": "Page",
+      "sumo": "DataTransfer",
+      "content": "One page scraped, parsed or exported.",
+      "family": "6. Data moved or processed",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "exa:page--page",
+        "firecrawl:page--page"
+      ],
+      "salt": "f4f95d1aea2169a1128727368c76b5e6"
+    },
+    {
+      "id": "payment-transaction",
+      "label": "Payment transaction",
+      "sumo": "ComputerProcess",
+      "content": "A percentage plus a fixed fee per completed purchase.",
+      "family": "3. Requests and calls",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "openai-and-stripe:payment-transaction--0-30-per-successful-transaction"
+      ],
+      "salt": "f912cc171d994ca807ef964e21a92fc4"
+    },
+    {
+      "id": "per-action-credit-charge",
+      "label": "Per-action credit charge",
+      "sumo": "ComputerProcess",
+      "content": "A fixed number of credits each time an agent takes an action.",
+      "family": "4. Executions and steps",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "relevance-ai:per-action-credit-charge--action",
+        "salesforce:per-action-credit-charge--flex-credits"
+      ],
+      "salt": "d4bc34f0b56cee6ff94245c9aa38a9fc"
+    },
+    {
+      "id": "per-gpu-software-subscription",
+      "label": "Per-GPU software subscription",
+      "sumo": "License",
+      "content": "A yearly or hourly fee per GPU for supported software.",
+      "family": "10. Licences, royalties and purchases",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "nvidia:per-gpu-software-subscription--gpu"
+      ],
+      "salt": "ecbf2b9ceb81a92d3d5822da2684f719"
+    },
+    {
+      "id": "per-organisation-or-per-instance-plan",
+      "label": "Per-organisation or per-instance plan",
+      "sumo": "ServiceContract",
+      "content": "A plan for the whole organisation or one hosted instance.",
+      "family": "7. Seats and plans",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "498b1020705f14fbe5500591cd4119cc"
+    },
+    {
+      "id": "per-token-surcharge",
+      "label": "Per-token surcharge",
+      "sumo": "InformationMeasure",
+      "content": "A fee per token on top of the model's price, charged by an app or gateway.",
+      "family": "1. Tokens",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "anysphere:per-token-surcharge--grok-build-token-rate"
+      ],
+      "salt": "bfc97273566fa9296eb20973d264e53a"
+    },
+    {
+      "id": "plan-fee-with-included-usage",
+      "label": "Plan fee with included usage",
+      "sumo": "ServiceContract",
+      "content": "A monthly fee that includes a dollar amount or quantity of usage.",
+      "family": "7. Seats and plans",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "hugging-face:plan-fee-with-included-usage--included-inference-credits",
+        "ollama:plan-fee-with-included-usage--included-inference-credits"
+      ],
+      "salt": "0bbba12ac377760930a7b20c54914e24"
+    },
+    {
+      "id": "plan-minimum",
+      "label": "Plan minimum",
+      "sumo": "Contract",
+      "content": "A monthly floor you pay even when usage is lower.",
+      "family": "9. Commitments and reservations",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "pinecone:plan-minimum--greater-of-500-mo-or-10-of-usage-spend",
+        "pinecone:plan-minimum--minimum-usage",
+        "temporal-technologies:plan-minimum--greater-of-500-mo-or-10-of-usage-spend",
+        "temporal-technologies:plan-minimum--minimum-usage",
+        "weaviate:plan-minimum--greater-of-500-mo-or-10-of-usage-spend",
+        "weaviate:plan-minimum--minimum-usage"
+      ],
+      "salt": "d931cd3ae08ea6dc79466c5f0b2594af"
+    },
+    {
+      "id": "platform-consumption-unit",
+      "label": "Platform consumption unit",
+      "sumo": "CurrencyMeasure",
+      "content": "compute, storage and tokens all expressed in one unit with a contract price",
+      "family": "8. Abstract units (a vendor currency)",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "databricks:platform-consumption-unit--dbu",
+        "snowflake:platform-consumption-unit--ai-credits"
+      ],
+      "salt": "68096cb426201e1e84ba17a116786dad"
+    },
+    {
+      "id": "policy-evaluation",
+      "label": "Policy evaluation",
+      "sumo": "ComputerProcess",
+      "content": "One authorisation check on a tool call.",
+      "family": "3. Requests and calls",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "aws:policy-evaluation--policy"
+      ],
+      "salt": "95b20c716391847aa9a5870a8d011a42"
+    },
+    {
+      "id": "provisioned-model-capacity",
+      "label": "Provisioned model capacity",
+      "sumo": "Contract",
+      "content": "Model throughput reserved per hour for a term; billed every hour of the term.",
+      "family": "9. Commitments and reservations",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "aws:provisioned-model-capacity--provisioned-throughput",
+        "aws:provisioned-model-capacity--reserved-tier",
+        "fireworks-ai:provisioned-model-capacity--reserved-throughput",
+        "google:provisioned-model-capacity--gsu",
+        "microsoft:provisioned-model-capacity--ptu",
+        "together-ai:provisioned-model-capacity--reserved-throughput"
+      ],
+      "salt": "23d4a7e90a3139d168d839e66c8061e1"
+    },
+    {
+      "id": "proxy-traffic",
+      "label": "Proxy traffic",
+      "sumo": "DataTransfer",
+      "content": "Gigabytes through a residential proxy.",
+      "family": "6. Data moved or processed",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "browser-use:proxy-traffic--gb-of-proxies",
+        "browser-use:proxy-traffic--proxy-gb",
+        "browserbase:proxy-traffic--gb-of-proxies",
+        "browserbase:proxy-traffic--proxy-gb"
+      ],
+      "salt": "e8588910c2901faf25fed021c25d9749"
+    },
+    {
+      "id": "public-ip-address-hour",
+      "label": "Public IP address-hour",
+      "sumo": "TimeDuration",
+      "content": "An hour of holding a public IPv4 address, attached or not.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "coreweave:public-ip-address-hour--public-ipv4-address"
+      ],
+      "salt": "7f55dd4c89867f377bbe297ff5431393"
+    },
+    {
+      "id": "repo-storage-tb-month",
+      "label": "Repo storage TB-month",
+      "sumo": "DigitalData",
+      "content": "Model and dataset repositories above the free allowance.",
+      "family": "5. Stored data",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "hugging-face:repo-storage-tb-month--per-tb-month"
+      ],
+      "salt": "9014b45201d9fd15651c0804812267c8"
+    },
+    {
+      "id": "result-above-a-threshold",
+      "label": "Result above a threshold",
+      "sumo": "ComputerProcess",
+      "content": "Each search result beyond the included number.",
+      "family": "3. Requests and calls",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "exa:result-above-a-threshold--each-result-above-10"
+      ],
+      "salt": "185ce7852e29454f74a342b2874b7273"
+    },
+    {
+      "id": "retrieval-call",
+      "label": "Retrieval call",
+      "sumo": "ComputerProcess",
+      "content": "One query against a hosted knowledge base or file index.",
+      "family": "3. Requests and calls",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "aws:retrieval-call--agentic-retrieve",
+        "aws:retrieval-call--retrieve",
+        "mem0ai:retrieval-call--retrieval-request",
+        "openai:retrieval-call--file-search-tool-call",
+        "pinecone:retrieval-call--read-unit"
+      ],
+      "salt": "df1aff408f1456c284ac0b100daa6ae2"
+    },
+    {
+      "id": "runner-minute",
+      "label": "Runner minute",
+      "sumo": "TimeDuration",
+      "content": "CI minutes, rounded up per job.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "github:runner-minute--github-actions-minutes"
+      ],
+      "salt": "b57b3298b09f07109ac3f492d858f23f"
+    },
+    {
+      "id": "sandbox-running-hour-by-size",
+      "label": "Sandbox running-hour by size",
+      "sumo": "TimeDuration",
+      "content": "An hour of a sandbox of a named size.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "alibaba:sandbox-running-hour-by-size--fc-agent-sandbox",
+        "letta:sandbox-running-hour-by-size--cloud-sandbox-runtime"
+      ],
+      "salt": "37ecd978118abe11cc61d5ca52b5fb92"
+    },
+    {
+      "id": "search-request",
+      "label": "Search request",
+      "sumo": "ComputerProcess",
+      "content": "One web search, usually priced per 1,000. Results come back as input tokens, billed again by the model.",
+      "family": "3. Requests and calls",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "anthropic:search-request--per-1-000-searches",
+        "brave-software:search-request--requests",
+        "exa:search-request--requests",
+        "microsoft:search-request--web-search-custom-search",
+        "openai:search-request--web-search",
+        "perplexity:search-request--pro-search"
+      ],
+      "salt": "a5860301bf38a2e6cc6a0fc53014081d"
+    },
+    {
+      "id": "session-checkpoint-storage",
+      "label": "Session / checkpoint storage",
+      "sumo": "DigitalData",
+      "content": "State of a paused agent session.",
+      "family": "5. Stored data",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "e87aa465b36e9d493f3ed731f32dee44"
+    },
+    {
+      "id": "session-hour",
+      "label": "Session-hour",
+      "sumo": "TimeDuration",
+      "content": "Wall-clock time a managed agent session is in the \"running\" state, whatever CPU it uses. Idle (waiting for the user) is not counted; waiting for the model is.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "anthropic:session-hour--session-runtime"
+      ],
+      "salt": "243a2f274299b936838f1f58fa2a8853"
+    },
+    {
+      "id": "source-available-restriction",
+      "label": "Source-available restriction",
+      "sumo": "License",
+      "content": "Free to read and self-host, with limits on reselling or multi-tenant hosting.",
+      "family": "10. Licences, royalties and purchases",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "79f159ee4018420ba81cd492822b441b"
+    },
+    {
+      "id": "spot-preemptible-hour",
+      "label": "Spot / preemptible hour",
+      "sumo": "TimeDuration",
+      "content": "The same machine at a floating or discounted rate, revocable.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "a9425865de3baa3a4599e80c96d70c65"
+    },
+    {
+      "id": "standards-body-membership-and-conformance-fee",
+      "label": "Standards-body membership and conformance fee",
+      "sumo": "License",
+      "content": "A yearly fee by company size; a fee to use the trademark.",
+      "family": "10. Licences, royalties and purchases",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "khronos-group:standards-body-membership-and-conformance-fee--adopter-fee"
+      ],
+      "salt": "f5e15e252e2594c22d1cfd8b498c52a7"
+    },
+    {
+      "id": "standby-minute",
+      "label": "Standby minute",
+      "sumo": "TimeDuration",
+      "content": "A minute an open realtime session waits.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "8a3575ec87a1a3b92e0b364f6aec4a34"
+    },
+    {
+      "id": "step-level-execution",
+      "label": "Step-level execution",
+      "sumo": "ComputerProcess",
+      "content": "Each step, activity, timer or signal inside a run. One agent session can be dozens.",
+      "family": "4. Executions and steps",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "inngest:step-level-execution--execution",
+        "restate:step-level-execution--durable-action",
+        "temporal-technologies:step-level-execution--action"
+      ],
+      "salt": "bc79533d59dc032a57e229d18b857076"
+    },
+    {
+      "id": "support-subscription",
+      "label": "Support subscription",
+      "sumo": "ServiceContract",
+      "content": "Per machine, per GPU or per named user per year.",
+      "family": "7. Seats and plans",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "8ccd38288241574b383eb0bb5935a09d"
+    },
+    {
+      "id": "task",
+      "label": "Task",
+      "sumo": "ComputerProcess",
+      "content": "One delegated coding task, limited per day and by concurrency.",
+      "family": "4. Executions and steps",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "google:task--concurrent-tasks",
+        "google:task--daily-tasks"
+      ],
+      "salt": "600ad6f657cadf158b9cabc0461d9fdf"
+    },
+    {
+      "id": "task-compute-second",
+      "label": "Task compute-second",
+      "sumo": "TimeDuration",
+      "content": "Seconds of a background task on a machine size, plus a per-run fee.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "trigger-dev:task-compute-second--compute-seconds",
+        "trigger-dev:task-compute-second--invocation"
+      ],
+      "salt": "987cdaba35be2747fca38f50cce6b3b7"
+    },
+    {
+      "id": "team-seat-month-with-a-minimum",
+      "label": "Team seat-month with a minimum",
+      "sumo": "ServiceContract",
+      "content": "The same, with a minimum seat count and often annual billing.",
+      "family": "7. Seats and plans",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "agno-agi:team-seat-month-with-a-minimum--seat",
+        "agno-agi:team-seat-month-with-a-minimum--team-member",
+        "agno-agi:team-seat-month-with-a-minimum--user",
+        "github:team-seat-month-with-a-minimum--granted-seat",
+        "google:team-seat-month-with-a-minimum--granted-seat",
+        "inngest:team-seat-month-with-a-minimum--seat",
+        "inngest:team-seat-month-with-a-minimum--team-member",
+        "inngest:team-seat-month-with-a-minimum--user",
+        "microsoft:team-seat-month-with-a-minimum--granted-seat",
+        "mistral-ai:team-seat-month-with-a-minimum--granted-seat",
+        "openai:team-seat-month-with-a-minimum--granted-seat",
+        "perplexity:team-seat-month-with-a-minimum--granted-seat",
+        "trigger-dev:team-seat-month-with-a-minimum--seat",
+        "trigger-dev:team-seat-month-with-a-minimum--team-member",
+        "trigger-dev:team-seat-month-with-a-minimum--user",
+        "workday:team-seat-month-with-a-minimum--seat",
+        "workday:team-seat-month-with-a-minimum--team-member",
+        "workday:team-seat-month-with-a-minimum--user"
+      ],
+      "salt": "1668aa2b3416d6f098e8eb4fa200fc7a"
+    },
+    {
+      "id": "text-unit",
+      "label": "Text unit",
+      "sumo": "ComputerProcess",
+      "content": "1,000 characters checked by a guardrail.",
+      "family": "3. Requests and calls",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "aws:text-unit--text-unit"
+      ],
+      "salt": "d961cf70115d4ebfa07f2f1f21b04292"
+    },
+    {
+      "id": "tokens-repriced-in-a-platform-unit",
+      "label": "Tokens repriced in a platform unit",
+      "sumo": "InformationMeasure",
+      "content": "The same tokens, billed in the platform's currency at the platform's rate, which can differ from the model vendor's list price.",
+      "family": "1. Tokens",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "databricks:tokens-repriced-in-a-platform-unit--model-serving-dbu-per-1m",
+        "github:tokens-repriced-in-a-platform-unit--github-ai-credits",
+        "microsoft:tokens-repriced-in-a-platform-unit--copilot-credit",
+        "openai:tokens-repriced-in-a-platform-unit--credits",
+        "snowflake:tokens-repriced-in-a-platform-unit--ai-credits-per-1m-tokens"
+      ],
+      "salt": "4c2be49cf8c3a054c0e61322420fae7a"
+    },
+    {
+      "id": "tool-cpu-second",
+      "label": "Tool CPU-second",
+      "sumo": "TimeDuration",
+      "content": "CPU seconds used by tools the platform runs for you.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "letta:tool-cpu-second--cpu-time"
+      ],
+      "salt": "5762407c52edc1a5ec7df29a8d243d9e"
+    },
+    {
+      "id": "tool-invocation",
+      "label": "Tool invocation",
+      "sumo": "ComputerProcess",
+      "content": "One call routed through a managed tool gateway, per 1,000.",
+      "family": "3. Requests and calls",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "aws:tool-invocation--gateway-api-invocations",
+        "aws:tool-invocation--invoketool",
+        "composio:tool-invocation--tool-call",
+        "composio:tool-invocation--trigger-event",
+        "digitalocean:tool-invocation--action-gateway",
+        "relevance-ai:tool-invocation--action",
+        "snowflake:tool-invocation--cortex-tools"
+      ],
+      "salt": "f73978e2c59d5a9295a0a68f4bbdf30f"
+    },
+    {
+      "id": "tool-overhead-token",
+      "label": "Tool-overhead token",
+      "sumo": "InformationMeasure",
+      "content": "Input tokens the provider adds when tools are enabled (tool-use system prompt, tool definitions, hidden tool instructions). Billed as input; not a separate line.",
+      "family": "1. Tokens",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "anthropic:tool-overhead-token--tool-use-system-prompt-tokens",
+        "google:tool-overhead-token--internal-tool-system-instructions-and-function-declarations-when-usin"
+      ],
+      "salt": "06f3e77c7d988d6fb7cf225dce91fd24"
+    },
+    {
+      "id": "trace-log-retention",
+      "label": "Trace / log retention",
+      "sumo": "DigitalData",
+      "content": "Traces or logs kept, by count, by GB, or by retention tier.",
+      "family": "5. Stored data",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "langchain:trace-log-retention--base-trace",
+        "langchain:trace-log-retention--extended-trace"
+      ],
+      "salt": "6310d73c9ec41e786442e8f847d86c68"
+    },
+    {
+      "id": "tracing-volume",
+      "label": "Tracing volume",
+      "sumo": "DataTransfer",
+      "content": "Spans, observations or events ingested by an observability backend. One agent session is tens of units.",
+      "family": "6. Data moved or processed",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "arize-ai:tracing-volume--spans",
+        "braintrust-data:tracing-volume--processed-data-gb",
+        "clickhouse:tracing-volume--billable-unit",
+        "inngest:tracing-volume--span-data-gb",
+        "kepler-software-inc:tracing-volume--observability-events",
+        "livekit:tracing-volume--observability-entries",
+        "pydantic-services-inc:tracing-volume--telemetry-records"
+      ],
+      "salt": "d839018cdbcfbc75e506bbe21c91f228"
+    },
+    {
+      "id": "transaction",
+      "label": "Transaction (character-based)",
+      "sumo": "ComputerProcess",
+      "content": "A unit of text processed, defined in characters, per 10,000.",
+      "family": "3. Requests and calls",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "oracle:transaction--data-ingestion",
+        "oracle:transaction--oci-generative-ai-agents"
+      ],
+      "salt": "4224d27fd9d4957bd63ef1c1973a3cda"
+    },
+    {
+      "id": "usage-multiple",
+      "label": "Usage multiple",
+      "sumo": "CurrencyMeasure",
+      "content": "an allowance stated as a multiple of another plan",
+      "family": "8. Abstract units (a vendor currency)",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "anysphere:usage-multiple--4x-15x-50x-plus"
+      ],
+      "salt": "86bbb103d5cd98fca7def5b8eaf60a01"
+    },
+    {
+      "id": "vcpu-hour-allocated",
+      "label": "vCPU-hour, allocated",
+      "sumo": "TimeDuration",
+      "content": "vCPU reserved for the agent or sandbox for as long as the session or replica exists.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "daytona:vcpu-hour-allocated--vcpu-h",
+        "e2b:vcpu-hour-allocated--vcpu-second",
+        "google:vcpu-hour-allocated--agent-compute",
+        "inngest:vcpu-hour-allocated--1-vcpu-compute-second",
+        "langchain:vcpu-hour-allocated--runtime-vcpu",
+        "microsoft:vcpu-hour-allocated--hosted-agents-vcpu",
+        "modal-labs:vcpu-hour-allocated--cpu"
+      ],
+      "salt": "319221bd1ccc7120af88e08f979f0d0f"
+    },
+    {
+      "id": "vcpu-second-vcpu-hour-active",
+      "label": "vCPU-second / vCPU-hour, active",
+      "sumo": "TimeDuration",
+      "content": "CPU time actually consumed by the agent's process; drops to zero during I/O wait.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "aws:vcpu-second-vcpu-hour-active--runtime-microvms-v2-cpu",
+        "digitalocean:vcpu-second-vcpu-hour-active--harness-runtime-cpu"
+      ],
+      "salt": "b5ab7cb518731f8423efab26e9cce06b"
+    },
+    {
+      "id": "vector-dimensions-stored",
+      "label": "Vector dimensions stored",
+      "sumo": "DigitalData",
+      "content": "Number of vectors times their dimension.",
+      "family": "5. Stored data",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "weaviate:vector-dimensions-stored--vector-dimensions"
+      ],
+      "salt": "59e4802c78fcc64f3f66a2df6178ca27"
+    },
+    {
+      "id": "warehouse-credit-hour",
+      "label": "Warehouse credit-hour",
+      "sumo": "TimeDuration",
+      "content": "An hour of a data-warehouse engine, with a minimum per start.",
+      "family": "2. Time on compute",
+      "source": "meters-glossary.md",
+      "same_as": [],
+      "salt": "e2a43d614082946ab0ebe97aac0f7ec2"
+    },
+    {
+      "id": "workflow-history-gb-hour",
+      "label": "Workflow history GB-hour",
+      "sumo": "DigitalData",
+      "content": "Size of the event history of open and closed workflows over time; open ones cost far more.",
+      "family": "5. Stored data",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "temporal-technologies:workflow-history-gb-hour--active-storage-gbh",
+        "temporal-technologies:workflow-history-gb-hour--retained-storage-gbh"
+      ],
+      "salt": "da011a36fcf3ebf6e0eacd22c70e03d0"
+    },
+    {
+      "id": "workflow-run",
+      "label": "Workflow run",
+      "sumo": "ComputerProcess",
+      "content": "One whole run of a workflow, however many steps.",
+      "family": "4. Executions and steps",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "crewai:workflow-run--workflow-execution",
+        "n8n:workflow-run--workflow-execution",
+        "workday:workflow-run--prediction"
+      ],
+      "salt": "b929ace1f55563ea273f137408c1242d"
+    },
+    {
+      "id": "write-call",
+      "label": "Write call",
+      "sumo": "ComputerProcess",
+      "content": "One insert or update into a store.",
+      "family": "3. Requests and calls",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "mem0ai:write-call--add-request",
+        "pinecone:write-call--write-unit",
+        "zep-ai:write-call--episode"
+      ],
+      "salt": "9856736cac6194f4ae992206d6204409"
+    }
+  ]
+}

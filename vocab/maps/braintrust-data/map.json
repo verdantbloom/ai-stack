@@ -1,0 +1,37 @@
+{
+  "owner": "braintrust-data",
+  "nodes": [
+    {
+      "id": "evaluation--scores",
+      "label": "scores",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Evaluation'",
+      "attribution": "exact",
+      "products": [
+        "braintrust"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:evaluation"
+      ],
+      "salt": "6547d3a972a675ba5fd46c81b50ff255"
+    },
+    {
+      "id": "tracing-volume--processed-data-gb",
+      "label": "processed data GB",
+      "sumo": "DataTransfer",
+      "content": "Word on the pricing page for the meter 'Tracing volume'",
+      "attribution": "exact",
+      "products": [
+        "braintrust"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tracing-volume"
+      ],
+      "salt": "3d443f94aa7281c50d8d77bde25c1e47"
+    }
+  ]
+}

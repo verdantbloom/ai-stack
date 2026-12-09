@@ -1,0 +1,21 @@
+{
+  "owner": "restate",
+  "nodes": [
+    {
+      "id": "step-level-execution--durable-action",
+      "label": "durable action",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Step-level execution'",
+      "attribution": "exact",
+      "products": [
+        "restate"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:step-level-execution"
+      ],
+      "salt": "08e5b4ba750bba87af7d091612f0ea43"
+    }
+  ]
+}

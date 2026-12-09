@@ -1,0 +1,21 @@
+{
+  "owner": "cloudflare",
+  "nodes": [
+    {
+      "id": "gb-second-gb-hour-of-memory--gb-s",
+      "label": "GB-s",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GB-second / GB-hour of memory'",
+      "attribution": "exact",
+      "products": [
+        "cloudflare-agents"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-second-gb-hour-of-memory"
+      ],
+      "salt": "2971ca746e7909a9aef368af962b3504"
+    }
+  ]
+}

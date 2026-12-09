@@ -1,0 +1,53 @@
+{
+  "owner": "chroma-core",
+  "nodes": [
+    {
+      "id": "data-scanned--tib-queried",
+      "label": "TiB queried",
+      "sumo": "DataTransfer",
+      "content": "Word on the pricing page for the meter 'Data scanned'",
+      "attribution": "exact",
+      "products": [
+        "chroma"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:data-scanned"
+      ],
+      "salt": "754556bfce038f599fe8b8ed44e1e418"
+    },
+    {
+      "id": "gb-month-gb-day-of-files-or-vectors--gb-month",
+      "label": "GB-month",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'GB-month / GB-day of files or vectors'",
+      "attribution": "group",
+      "products": [
+        "chroma"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-month-gb-day-of-files-or-vectors"
+      ],
+      "salt": "3d2f2a65d070f76dd03ce1f94f9ece0b"
+    },
+    {
+      "id": "gb-month-gb-day-of-files-or-vectors--gib-month",
+      "label": "GiB-month",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'GB-month / GB-day of files or vectors'",
+      "attribution": "group",
+      "products": [
+        "chroma"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-month-gb-day-of-files-or-vectors"
+      ],
+      "salt": "bf1ca4a5be62a6d087eb6b9be556f066"
+    }
+  ]
+}

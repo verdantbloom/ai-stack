@@ -1,0 +1,165 @@
+{
+  "owner": "coreweave",
+  "nodes": [
+    {
+      "id": "block-volume-gb-month--filesystem",
+      "label": "filesystem",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Block / volume GB-month'",
+      "attribution": "group",
+      "products": [
+        "coreweave"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:block-volume-gb-month"
+      ],
+      "salt": "b677c1c9672ec49d06dab251061b9f38"
+    },
+    {
+      "id": "block-volume-gb-month--network-volume",
+      "label": "network volume",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Block / volume GB-month'",
+      "attribution": "group",
+      "products": [
+        "coreweave"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:block-volume-gb-month"
+      ],
+      "salt": "6781cc05c60e36bc521b9b75bf6ab02f"
+    },
+    {
+      "id": "block-volume-gb-month--volume-disk",
+      "label": "volume disk",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Block / volume GB-month'",
+      "attribution": "group",
+      "products": [
+        "coreweave"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:block-volume-gb-month"
+      ],
+      "salt": "c661202ecc47ba2bc64128e66f33668c"
+    },
+    {
+      "id": "block-volume-gb-month--volumes",
+      "label": "Volumes",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Block / volume GB-month'",
+      "attribution": "group",
+      "products": [
+        "coreweave"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:block-volume-gb-month"
+      ],
+      "salt": "89f1f9a3fd2b7661ae7c8793f0cee2db"
+    },
+    {
+      "id": "compute-commitment--up-to-60",
+      "label": "up to 60%",
+      "sumo": "Contract",
+      "content": "Word on the pricing page for the meter 'Compute commitment'",
+      "attribution": "exact",
+      "products": [
+        "coreweave"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:compute-commitment"
+      ],
+      "salt": "66d9af0feeb0f0ede4e1c38ee0b507f8"
+    },
+    {
+      "id": "gpu-instance-hour--on-demand",
+      "label": "On-Demand",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU instance-hour'",
+      "attribution": "group",
+      "products": [
+        "coreweave"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-instance-hour"
+      ],
+      "salt": "674175b64e4bc8b71e95692953166690"
+    },
+    {
+      "id": "gpu-instance-hour--price-gpu-hr",
+      "label": "Price/GPU/hr",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU instance-hour'",
+      "attribution": "group",
+      "products": [
+        "coreweave"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-instance-hour"
+      ],
+      "salt": "66a188f5c687921bdb28e91170def275"
+    },
+    {
+      "id": "gpu-instance-hour--vm-hour",
+      "label": "VM hour",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU instance-hour'",
+      "attribution": "group",
+      "products": [
+        "coreweave"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-instance-hour"
+      ],
+      "salt": "b7ee8d74d6d359694b1fab695d8fcc0e"
+    },
+    {
+      "id": "node-hour--on-demand-price-hour",
+      "label": "On-Demand Price ... / Hour",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Node-hour'",
+      "attribution": "exact",
+      "products": [
+        "coreweave"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:node-hour"
+      ],
+      "salt": "4d693ce36f72a898609c85101b6fcd3e"
+    },
+    {
+      "id": "public-ip-address-hour--public-ipv4-address",
+      "label": "public IPv4 address",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Public IP address-hour'",
+      "attribution": "exact",
+      "products": [
+        "coreweave"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:public-ip-address-hour"
+      ],
+      "salt": "032a3ff1fcffa335e5fe804ec2f04ee1"
+    }
+  ]
+}

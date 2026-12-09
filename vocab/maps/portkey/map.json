@@ -1,0 +1,21 @@
+{
+  "owner": "portkey",
+  "nodes": [
+    {
+      "id": "gateway-request--requests-per-month",
+      "label": "Requests per Month",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Gateway request'",
+      "attribution": "exact",
+      "products": [
+        "portkey"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gateway-request"
+      ],
+      "salt": "28a010463633caf234facaec77551d9f"
+    }
+  ]
+}

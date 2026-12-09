@@ -1,0 +1,21 @@
+{
+  "owner": "ibm",
+  "nodes": [
+    {
+      "id": "message--messages",
+      "label": "messages",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Message'",
+      "attribution": "exact",
+      "products": [
+        "watsonx-orchestrate"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:message"
+      ],
+      "salt": "c2cf381795c0a223cd8f81144c9424c1"
+    }
+  ]
+}

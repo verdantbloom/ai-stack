@@ -1,0 +1,53 @@
+{
+  "owner": "oracle",
+  "nodes": [
+    {
+      "id": "gb-month-gb-day-of-files-or-vectors--knowledge-base-storage",
+      "label": "Knowledge Base Storage",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'GB-month / GB-day of files or vectors'",
+      "attribution": "exact",
+      "products": [
+        "oci-generative-ai-agents"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-month-gb-day-of-files-or-vectors"
+      ],
+      "salt": "0e996780a4b3e8e725f2c400ddf18e28"
+    },
+    {
+      "id": "transaction--data-ingestion",
+      "label": "Data Ingestion",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Transaction (character-based)'",
+      "attribution": "exact",
+      "products": [
+        "oci-generative-ai-agents"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:transaction"
+      ],
+      "salt": "c03e97b72166731ed3277294f50db3fa"
+    },
+    {
+      "id": "transaction--oci-generative-ai-agents",
+      "label": "OCI Generative AI Agents",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Transaction (character-based)'",
+      "attribution": "exact",
+      "products": [
+        "oci-generative-ai-agents"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:transaction"
+      ],
+      "salt": "326fa332a731d745e291a28d91cdd070"
+    }
+  ]
+}

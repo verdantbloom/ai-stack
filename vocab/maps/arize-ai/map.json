@@ -1,0 +1,21 @@
+{
+  "owner": "arize-ai",
+  "nodes": [
+    {
+      "id": "tracing-volume--spans",
+      "label": "spans",
+      "sumo": "DataTransfer",
+      "content": "Word on the pricing page for the meter 'Tracing volume'",
+      "attribution": "exact",
+      "products": [
+        "arize-phoenix"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tracing-volume"
+      ],
+      "salt": "6ccb1d6ab186ecd171fd43c58f16fea1"
+    }
+  ]
+}

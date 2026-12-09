@@ -1,0 +1,21 @@
+{
+  "owner": "openai-and-stripe",
+  "nodes": [
+    {
+      "id": "payment-transaction--0-30-per-successful-transaction",
+      "label": "% + $0.30 per successful transaction",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Payment transaction'",
+      "attribution": "exact",
+      "products": [
+        "agentic-commerce-protocol"
+      ],
+      "layer": "L4",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:payment-transaction"
+      ],
+      "salt": "df7472ae3ebe6764135bcb9316399081"
+    }
+  ]
+}

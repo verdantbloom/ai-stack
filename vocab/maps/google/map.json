@@ -1,0 +1,433 @@
+{
+  "owner": "google",
+  "nodes": [
+    {
+      "id": "cache-read-token--cache-hit",
+      "label": "CACHE HIT",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "gemini-api",
+        "vertex-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "ae9260c3ca569f8ad65ce5f33f51ac73"
+    },
+    {
+      "id": "cache-read-token--cache-hits-and-refreshes",
+      "label": "Cache hits and refreshes",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "gemini-api",
+        "vertex-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "c6a0e2d4bda5021671d0fe8d4a589f19"
+    },
+    {
+      "id": "cache-read-token--cached-input",
+      "label": "Cached input",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "gemini-api",
+        "vertex-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "c4e70503a07d9a6154eea729c55975b9"
+    },
+    {
+      "id": "cache-read-token--context-caching-price",
+      "label": "Context caching price",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "gemini-api",
+        "vertex-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "6cd96902b1d7aae63c5b40c47b6baf8d"
+    },
+    {
+      "id": "cache-read-token--unknown",
+      "label": "(cached)",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "gemini-api",
+        "vertex-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "394ceb434a428e25027162884e4b9667"
+    },
+    {
+      "id": "cache-storage--1-00-1-000-000-tokens-per-hour",
+      "label": "$1.00 / 1,000,000 tokens per hour",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache storage (token-hour)'",
+      "attribution": "exact",
+      "products": [
+        "gemini-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-storage"
+      ],
+      "salt": "5f091c52972eb296393eb4152d1d4cba"
+    },
+    {
+      "id": "cache-write-token--cache-writes",
+      "label": "Cache writes (30 min / 12 hr)",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-write token'",
+      "attribution": "exact",
+      "products": [
+        "vertex-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-write-token"
+      ],
+      "salt": "50de4c5f7601478b9e85fd6b9252fd2f"
+    },
+    {
+      "id": "chip-hour--per-chip-hour",
+      "label": "per chip-hour",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Chip-hour'",
+      "attribution": "exact",
+      "products": [
+        "google-tpu"
+      ],
+      "layer": "L16",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:chip-hour"
+      ],
+      "salt": "b9bf279731ea65c1814ea3831f467cf3"
+    },
+    {
+      "id": "gb-month-gb-day-of-files-or-vectors--agent-storage",
+      "label": "Agent Storage",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'GB-month / GB-day of files or vectors'",
+      "attribution": "exact",
+      "products": [
+        "gemini-api",
+        "gemini-enterprise",
+        "gemini-enterprise-agent-runtime"
+      ],
+      "layer": "L1,L6,L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-month-gb-day-of-files-or-vectors"
+      ],
+      "salt": "2fa202a3fff4a101734d05db20ba34ad"
+    },
+    {
+      "id": "gpu-instance-hour--on-demand",
+      "label": "On-Demand",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU instance-hour'",
+      "attribution": "group",
+      "products": [
+        "google-compute-engine"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-instance-hour"
+      ],
+      "salt": "b7e017e063b06f6c909d616b3c8e7246"
+    },
+    {
+      "id": "gpu-instance-hour--price-gpu-hr",
+      "label": "Price/GPU/hr",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU instance-hour'",
+      "attribution": "group",
+      "products": [
+        "google-compute-engine"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-instance-hour"
+      ],
+      "salt": "0b527062ab43610de7cca0a9e05e1401"
+    },
+    {
+      "id": "gpu-instance-hour--vm-hour",
+      "label": "VM hour",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU instance-hour'",
+      "attribution": "group",
+      "products": [
+        "google-compute-engine"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-instance-hour"
+      ],
+      "salt": "488e8ac86485c8b4bcf0e7c8136156d2"
+    },
+    {
+      "id": "grounding-request--grounding-with-google-search-maps-your-data",
+      "label": "Grounding with Google Search / Maps / your data",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Grounding request'",
+      "attribution": "exact",
+      "products": [
+        "gemini-api",
+        "vertex-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:grounding-request"
+      ],
+      "salt": "d8fd04e363ff41364310a7612c54b623"
+    },
+    {
+      "id": "input-token--base-input-tokens",
+      "label": "Base input tokens",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "gemini-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "652d4fd42a3713515aa63568f0693ddc"
+    },
+    {
+      "id": "input-token--cache-miss",
+      "label": "CACHE MISS",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "gemini-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "9eb68fededc629e35f3dbb87ef6e0435"
+    },
+    {
+      "id": "input-token--input",
+      "label": "Input",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "gemini-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "b045d990c011bc8b6d361a5bfea4edf6"
+    },
+    {
+      "id": "input-token--input-price",
+      "label": "Input price",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "gemini-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "f047366d74e4b9e441181b5ed92b5054"
+    },
+    {
+      "id": "memory-event-record--memory-bank",
+      "label": "Memory Bank",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Memory event / record'",
+      "attribution": "group",
+      "products": [
+        "gemini-api",
+        "gemini-enterprise",
+        "gemini-enterprise-agent-runtime"
+      ],
+      "layer": "L1,L6,L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:memory-event-record"
+      ],
+      "salt": "ba00f507b84bf9a1bc93ee8d5e0f52e2"
+    },
+    {
+      "id": "memory-event-record--sessions",
+      "label": "Sessions",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Memory event / record'",
+      "attribution": "group",
+      "products": [
+        "gemini-api",
+        "gemini-enterprise",
+        "gemini-enterprise-agent-runtime"
+      ],
+      "layer": "L1,L6,L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:memory-event-record"
+      ],
+      "salt": "0de95eef1d3f8ace60f84485716ccfd5"
+    },
+    {
+      "id": "model-request-per-day--maximum-model-requests-user-day",
+      "label": "maximum model requests / user / day",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Model request per day'",
+      "attribution": "exact",
+      "products": [
+        "gemini-cli"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:model-request-per-day"
+      ],
+      "salt": "c37712ef6ff98510f2783046aa843046"
+    },
+    {
+      "id": "provisioned-model-capacity--gsu",
+      "label": "GSU",
+      "sumo": "Contract",
+      "content": "Word on the pricing page for the meter 'Provisioned model capacity'",
+      "attribution": "exact",
+      "products": [
+        "vertex-ai"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:provisioned-model-capacity"
+      ],
+      "salt": "c11786cc669501663c2540f395f0edf6"
+    },
+    {
+      "id": "task--concurrent-tasks",
+      "label": "Concurrent Tasks",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Task'",
+      "attribution": "exact",
+      "products": [
+        "google-jules"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:task"
+      ],
+      "salt": "735eb40d637b7137ad8ad6617cae3d04"
+    },
+    {
+      "id": "task--daily-tasks",
+      "label": "Daily Tasks",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Task'",
+      "attribution": "exact",
+      "products": [
+        "google-jules"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:task"
+      ],
+      "salt": "9a128ff8d7515483205b64b0d8d16645"
+    },
+    {
+      "id": "team-seat-month-with-a-minimum--granted-seat",
+      "label": "granted seat",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Team seat-month with a minimum'",
+      "attribution": "exact",
+      "products": [
+        "gemini-enterprise"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:team-seat-month-with-a-minimum"
+      ],
+      "salt": "633af8ec03daa6cdd9750b5af19eb2fa"
+    },
+    {
+      "id": "tool-overhead-token--internal-tool-system-instructions-and-function-declarations-when-usin",
+      "label": "internal tool system instructions and function declarations when using grounding",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Tool-overhead token'",
+      "attribution": "exact",
+      "products": [
+        "gemini-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tool-overhead-token"
+      ],
+      "salt": "1db1b5f621c642c8e42e54ca3efe8135"
+    },
+    {
+      "id": "vcpu-hour-allocated--agent-compute",
+      "label": "Agent Compute",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'vCPU-hour, allocated'",
+      "attribution": "exact",
+      "products": [
+        "gemini-enterprise-agent-runtime"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:vcpu-hour-allocated"
+      ],
+      "salt": "d81a52c95339ca2ad058c2652b4bc9d5"
+    }
+  ]
+}

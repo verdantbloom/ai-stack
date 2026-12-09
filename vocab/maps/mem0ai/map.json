@@ -1,0 +1,37 @@
+{
+  "owner": "mem0ai",
+  "nodes": [
+    {
+      "id": "retrieval-call--retrieval-request",
+      "label": "retrieval request",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Retrieval call'",
+      "attribution": "exact",
+      "products": [
+        "mem0"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:retrieval-call"
+      ],
+      "salt": "243457b5cce69e579f2a4874459f387e"
+    },
+    {
+      "id": "write-call--add-request",
+      "label": "add request",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Write call'",
+      "attribution": "exact",
+      "products": [
+        "mem0"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:write-call"
+      ],
+      "salt": "809abdd1c67a75dccbec56e8d87836a9"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "owner": "e2b",
+  "nodes": [
+    {
+      "id": "gb-second-gb-hour-of-memory--agent-memory",
+      "label": "Agent Memory",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GB-second / GB-hour of memory'",
+      "attribution": "exact",
+      "products": [
+        "e2b"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-second-gb-hour-of-memory"
+      ],
+      "salt": "38d0a32059804b774de26ce7bd706df6"
+    },
+    {
+      "id": "gb-second-gb-hour-of-memory--gib-second",
+      "label": "GiB-second",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GB-second / GB-hour of memory'",
+      "attribution": "exact",
+      "products": [
+        "e2b"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-second-gb-hour-of-memory"
+      ],
+      "salt": "353428d56abcb03c6285d2a4094a5021"
+    },
+    {
+      "id": "gb-second-gb-hour-of-memory--harness-runtime-memory",
+      "label": "Harness Runtime memory",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GB-second / GB-hour of memory'",
+      "attribution": "exact",
+      "products": [
+        "e2b"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-second-gb-hour-of-memory"
+      ],
+      "salt": "eb57239ff7582bc8096cee41c13f40ad"
+    },
+    {
+      "id": "gb-second-gb-hour-of-memory--memory",
+      "label": "Memory (GiB-hour)",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GB-second / GB-hour of memory'",
+      "attribution": "exact",
+      "products": [
+        "e2b"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-second-gb-hour-of-memory"
+      ],
+      "salt": "fdc47c1a2e32315908aa4dbc155be005"
+    },
+    {
+      "id": "gb-second-gb-hour-of-memory--runtime-v2-memory",
+      "label": "Runtime v2 Memory",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GB-second / GB-hour of memory'",
+      "attribution": "exact",
+      "products": [
+        "e2b"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-second-gb-hour-of-memory"
+      ],
+      "salt": "046df97e962b9102b657463a925fe16a"
+    },
+    {
+      "id": "vcpu-hour-allocated--vcpu-second",
+      "label": "vCPU-second",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'vCPU-hour, allocated'",
+      "attribution": "exact",
+      "products": [
+        "e2b"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:vcpu-hour-allocated"
+      ],
+      "salt": "41226ceb0eb271c4a95d26ac32c4b007"
+    }
+  ]
+}

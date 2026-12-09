@@ -1,0 +1,245 @@
+{
+  "owner": "anthropic",
+  "nodes": [
+    {
+      "id": "cache-read-token--cache-hit",
+      "label": "CACHE HIT",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "anthropic-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "285b1fba0a07073496b14559e69934d8"
+    },
+    {
+      "id": "cache-read-token--cache-hits-and-refreshes",
+      "label": "Cache hits and refreshes",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "anthropic-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "0c935ed4e534432942312f17a812651b"
+    },
+    {
+      "id": "cache-read-token--cached-input",
+      "label": "Cached input",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "anthropic-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "89a0aaca97d72ab942c24dd7549740ce"
+    },
+    {
+      "id": "cache-read-token--context-caching-price",
+      "label": "Context caching price",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "anthropic-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "532929dbbe686e1cc7de1a197ccf9d2a"
+    },
+    {
+      "id": "cache-read-token--unknown",
+      "label": "(cached)",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-read token'",
+      "attribution": "group",
+      "products": [
+        "anthropic-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-read-token"
+      ],
+      "salt": "2c430fd0582653abcaad9c9d4753c322"
+    },
+    {
+      "id": "cache-write-token--5m-cache-writes-1h-cache-writes",
+      "label": "5m cache writes / 1h cache writes",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Cache-write token'",
+      "attribution": "exact",
+      "products": [
+        "anthropic-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:cache-write-token"
+      ],
+      "salt": "5cb7a42befa0aeb75ab1a671c40940a7"
+    },
+    {
+      "id": "container-session--container-hour",
+      "label": "container hour",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Container session'",
+      "attribution": "exact",
+      "products": [
+        "anthropic-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:container-session"
+      ],
+      "salt": "b2719b9aaf6cf1a7d6eea914be21fbef"
+    },
+    {
+      "id": "container-session--per-hour-per-container",
+      "label": "per hour, per container",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Container session'",
+      "attribution": "exact",
+      "products": [
+        "anthropic-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:container-session"
+      ],
+      "salt": "116c86b8edc817778612825e9d30ec02"
+    },
+    {
+      "id": "input-token--base-input-tokens",
+      "label": "Base input tokens",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "anthropic-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "7a29d97c40d4fe9ccce675f986e5fa30"
+    },
+    {
+      "id": "input-token--cache-miss",
+      "label": "CACHE MISS",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "anthropic-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "5f9099e14f9512269df9cb14478f9955"
+    },
+    {
+      "id": "input-token--input",
+      "label": "Input",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "anthropic-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "39fd687fe38fd2358c9096a1e0266dec"
+    },
+    {
+      "id": "input-token--input-price",
+      "label": "Input price",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Input token'",
+      "attribution": "group",
+      "products": [
+        "anthropic-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:input-token"
+      ],
+      "salt": "6f45d1968ae3b5030e045bbb858aaf22"
+    },
+    {
+      "id": "search-request--per-1-000-searches",
+      "label": "per 1,000 searches",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Search request'",
+      "attribution": "exact",
+      "products": [
+        "anthropic-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:search-request"
+      ],
+      "salt": "9daea21b202280657c7d95e7b3746ab6"
+    },
+    {
+      "id": "session-hour--session-runtime",
+      "label": "Session runtime",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Session-hour'",
+      "attribution": "exact",
+      "products": [
+        "claude-managed-agents"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:session-hour"
+      ],
+      "salt": "4c58e8371205f7abe65e4bff19ebc8c2"
+    },
+    {
+      "id": "tool-overhead-token--tool-use-system-prompt-tokens",
+      "label": "Tool use system prompt tokens",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Tool-overhead token'",
+      "attribution": "exact",
+      "products": [
+        "anthropic-api"
+      ],
+      "layer": "L7",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tool-overhead-token"
+      ],
+      "salt": "ac32677cc2fca8fdab6d0a5ec0e949bb"
+    }
+  ]
+}

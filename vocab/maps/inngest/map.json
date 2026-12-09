@@ -1,0 +1,101 @@
+{
+  "owner": "inngest",
+  "nodes": [
+    {
+      "id": "step-level-execution--execution",
+      "label": "execution",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Step-level execution'",
+      "attribution": "exact",
+      "products": [
+        "inngest"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:step-level-execution"
+      ],
+      "salt": "33547fc8f5436f2b27511100965631c2"
+    },
+    {
+      "id": "team-seat-month-with-a-minimum--seat",
+      "label": "seat",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Team seat-month with a minimum'",
+      "attribution": "group",
+      "products": [
+        "inngest"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:team-seat-month-with-a-minimum"
+      ],
+      "salt": "95982ace88f49898909870a353818af5"
+    },
+    {
+      "id": "team-seat-month-with-a-minimum--team-member",
+      "label": "team member",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Team seat-month with a minimum'",
+      "attribution": "group",
+      "products": [
+        "inngest"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:team-seat-month-with-a-minimum"
+      ],
+      "salt": "bf32660c8209c4340283dd73a92b9ed1"
+    },
+    {
+      "id": "team-seat-month-with-a-minimum--user",
+      "label": "user",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Team seat-month with a minimum'",
+      "attribution": "group",
+      "products": [
+        "inngest"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:team-seat-month-with-a-minimum"
+      ],
+      "salt": "e03f19f13a60073b03a10a60249f6e1c"
+    },
+    {
+      "id": "tracing-volume--span-data-gb",
+      "label": "span data GB",
+      "sumo": "DataTransfer",
+      "content": "Word on the pricing page for the meter 'Tracing volume'",
+      "attribution": "exact",
+      "products": [
+        "inngest"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tracing-volume"
+      ],
+      "salt": "d2e9d81fbfedf00f15b05d3600d21d1f"
+    },
+    {
+      "id": "vcpu-hour-allocated--1-vcpu-compute-second",
+      "label": "1 vCPU Compute / second",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'vCPU-hour, allocated'",
+      "attribution": "exact",
+      "products": [
+        "inngest"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:vcpu-hour-allocated"
+      ],
+      "salt": "d778a10db2e21dc46e142255d5f5ee5a"
+    }
+  ]
+}

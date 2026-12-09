@@ -1,0 +1,12 @@
+# SUMO class names used by the ai-stack vocabulary pilot (https://github.com/ontologyportal/sumo).
+# Each was checked to exist as a subclass/instance in Merge.kif, Mid-level-ontology.kif, QoSontology.kif,
+# ComputingBrands.kif or FinancialOntology.kif (master, 2026-12-08). This file is pinned: its sha256 is in every root.
+ComputerProcess
+Contract
+CurrencyMeasure
+DataTransfer
+DigitalData
+InformationMeasure
+License
+ServiceContract
+TimeDuration

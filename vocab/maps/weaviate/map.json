@@ -1,0 +1,85 @@
+{
+  "owner": "weaviate",
+  "nodes": [
+    {
+      "id": "gb-month-gb-day-of-files-or-vectors--gb-month",
+      "label": "GB-month",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'GB-month / GB-day of files or vectors'",
+      "attribution": "group",
+      "products": [
+        "weaviate"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-month-gb-day-of-files-or-vectors"
+      ],
+      "salt": "f7bdd17e3244db4ed23b6c250f5003c1"
+    },
+    {
+      "id": "gb-month-gb-day-of-files-or-vectors--gib-month",
+      "label": "GiB-month",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'GB-month / GB-day of files or vectors'",
+      "attribution": "group",
+      "products": [
+        "weaviate"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-month-gb-day-of-files-or-vectors"
+      ],
+      "salt": "e44bd347f6da637b7b80fbb67c648345"
+    },
+    {
+      "id": "plan-minimum--greater-of-500-mo-or-10-of-usage-spend",
+      "label": "Greater of $500/mo or 10% of Usage Spend",
+      "sumo": "Contract",
+      "content": "Word on the pricing page for the meter 'Plan minimum'",
+      "attribution": "group",
+      "products": [
+        "weaviate"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:plan-minimum"
+      ],
+      "salt": "e6134245496ec845bf5d97bc6bc43a2d"
+    },
+    {
+      "id": "plan-minimum--minimum-usage",
+      "label": "minimum usage",
+      "sumo": "Contract",
+      "content": "Word on the pricing page for the meter 'Plan minimum'",
+      "attribution": "group",
+      "products": [
+        "weaviate"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:plan-minimum"
+      ],
+      "salt": "55cccc510d08d4a8f03c869f6006a556"
+    },
+    {
+      "id": "vector-dimensions-stored--vector-dimensions",
+      "label": "vector dimensions",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Vector dimensions stored'",
+      "attribution": "exact",
+      "products": [
+        "weaviate"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:vector-dimensions-stored"
+      ],
+      "salt": "873aae4e07b6c710aab965929054bb8f"
+    }
+  ]
+}

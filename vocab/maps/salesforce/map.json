@@ -1,0 +1,69 @@
+{
+  "owner": "salesforce",
+  "nodes": [
+    {
+      "id": "conversation-resolution--conversations",
+      "label": "Conversations",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Conversation / resolution'",
+      "attribution": "exact",
+      "products": [
+        "agentforce"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:conversation-resolution"
+      ],
+      "salt": "a7cb42706209dc88467b2bfb51ecfb35"
+    },
+    {
+      "id": "conversation-resolution--help-agent-resolutions",
+      "label": "Help Agent Resolutions",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Conversation / resolution'",
+      "attribution": "exact",
+      "products": [
+        "agentforce"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:conversation-resolution"
+      ],
+      "salt": "e8f339b1ea6d2c5d77346421c5429122"
+    },
+    {
+      "id": "credit-per-action--flex-credits",
+      "label": "Flex Credits",
+      "sumo": "CurrencyMeasure",
+      "content": "Word on the pricing page for the meter 'Credit per action'",
+      "attribution": "exact",
+      "products": [
+        "agentforce"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:credit-per-action"
+      ],
+      "salt": "73e22ce454d789e521a512ee084d0786"
+    },
+    {
+      "id": "per-action-credit-charge--flex-credits",
+      "label": "Flex Credits",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Per-action credit charge'",
+      "attribution": "exact",
+      "products": [
+        "agentforce"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:per-action-credit-charge"
+      ],
+      "salt": "de96e29aa41ce29951ea111d8e4b483b"
+    }
+  ]
+}

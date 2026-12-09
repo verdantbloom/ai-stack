@@ -1,0 +1,69 @@
+{
+  "owner": "workday",
+  "nodes": [
+    {
+      "id": "team-seat-month-with-a-minimum--seat",
+      "label": "seat",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Team seat-month with a minimum'",
+      "attribution": "group",
+      "products": [
+        "flowise"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:team-seat-month-with-a-minimum"
+      ],
+      "salt": "2d5009d8606ba9fc8d8752e46eb91008"
+    },
+    {
+      "id": "team-seat-month-with-a-minimum--team-member",
+      "label": "team member",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Team seat-month with a minimum'",
+      "attribution": "group",
+      "products": [
+        "flowise"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:team-seat-month-with-a-minimum"
+      ],
+      "salt": "c2172c9c4446052ae099682d178d8c1a"
+    },
+    {
+      "id": "team-seat-month-with-a-minimum--user",
+      "label": "user",
+      "sumo": "ServiceContract",
+      "content": "Word on the pricing page for the meter 'Team seat-month with a minimum'",
+      "attribution": "group",
+      "products": [
+        "flowise"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:team-seat-month-with-a-minimum"
+      ],
+      "salt": "db084f37e1f6ec0879e069602bfad8d7"
+    },
+    {
+      "id": "workflow-run--prediction",
+      "label": "prediction",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Workflow run'",
+      "attribution": "exact",
+      "products": [
+        "flowise"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:workflow-run"
+      ],
+      "salt": "248641d8f1ae4d6b51399baef9c7585c"
+    }
+  ]
+}

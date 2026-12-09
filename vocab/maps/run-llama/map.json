@@ -1,0 +1,21 @@
+{
+  "owner": "run-llama",
+  "nodes": [
+    {
+      "id": "gb-month-gb-day-of-files-or-vectors--100-credits-gb-day",
+      "label": "100 credits/GB/day",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'GB-month / GB-day of files or vectors'",
+      "attribution": "exact",
+      "products": [
+        "llamaindex"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-month-gb-day-of-files-or-vectors"
+      ],
+      "salt": "68399943949229ba50bb62766239aba6"
+    }
+  ]
+}

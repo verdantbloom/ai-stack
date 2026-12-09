@@ -1,0 +1,37 @@
+{
+  "owner": "livekit",
+  "nodes": [
+    {
+      "id": "agent-session-minute--agent-session-minutes",
+      "label": "agent session minutes",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Agent-session minute (voice)'",
+      "attribution": "exact",
+      "products": [
+        "livekit-agents"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:agent-session-minute"
+      ],
+      "salt": "d42bc3a22dd2ac9e49366bd79220787d"
+    },
+    {
+      "id": "tracing-volume--observability-entries",
+      "label": "observability entries",
+      "sumo": "DataTransfer",
+      "content": "Word on the pricing page for the meter 'Tracing volume'",
+      "attribution": "exact",
+      "products": [
+        "livekit-agents"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:tracing-volume"
+      ],
+      "salt": "4547a8befca0a7c041353cc66e18155e"
+    }
+  ]
+}

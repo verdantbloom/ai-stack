@@ -1,0 +1,37 @@
+{
+  "owner": "browser-use",
+  "nodes": [
+    {
+      "id": "proxy-traffic--gb-of-proxies",
+      "label": "GB of proxies",
+      "sumo": "DataTransfer",
+      "content": "Word on the pricing page for the meter 'Proxy traffic'",
+      "attribution": "group",
+      "products": [
+        "browser-use"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:proxy-traffic"
+      ],
+      "salt": "6058197e4eb50b87b575f96ba420147a"
+    },
+    {
+      "id": "proxy-traffic--proxy-gb",
+      "label": "proxy GB",
+      "sumo": "DataTransfer",
+      "content": "Word on the pricing page for the meter 'Proxy traffic'",
+      "attribution": "group",
+      "products": [
+        "browser-use"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:proxy-traffic"
+      ],
+      "salt": "3fec1b5ca1a87f76689a0a21ae2ee456"
+    }
+  ]
+}

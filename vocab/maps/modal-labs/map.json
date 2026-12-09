@@ -1,0 +1,133 @@
+{
+  "owner": "modal-labs",
+  "nodes": [
+    {
+      "id": "block-volume-gb-month--filesystem",
+      "label": "filesystem",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Block / volume GB-month'",
+      "attribution": "group",
+      "products": [
+        "modal"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:block-volume-gb-month"
+      ],
+      "salt": "7479fc0fb3b70d827989ae992346b3d6"
+    },
+    {
+      "id": "block-volume-gb-month--network-volume",
+      "label": "network volume",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Block / volume GB-month'",
+      "attribution": "group",
+      "products": [
+        "modal"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:block-volume-gb-month"
+      ],
+      "salt": "131124e4725e0286d66ab5f9d990e2d3"
+    },
+    {
+      "id": "block-volume-gb-month--volume-disk",
+      "label": "volume disk",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Block / volume GB-month'",
+      "attribution": "group",
+      "products": [
+        "modal"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:block-volume-gb-month"
+      ],
+      "salt": "2cf740ea6457b8f6548cbffab721e681"
+    },
+    {
+      "id": "block-volume-gb-month--volumes",
+      "label": "Volumes",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Block / volume GB-month'",
+      "attribution": "group",
+      "products": [
+        "modal"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:block-volume-gb-month"
+      ],
+      "salt": "b3540f47d600642bf070b3de3de131f6"
+    },
+    {
+      "id": "gb-second-gb-hour-of-memory--memory",
+      "label": "Memory",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GB-second / GB-hour of memory'",
+      "attribution": "exact",
+      "products": [
+        "modal"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gb-second-gb-hour-of-memory"
+      ],
+      "salt": "11a5b10e3162875822288b4fc6b6dcf7"
+    },
+    {
+      "id": "gpu-second--gpu-tasks",
+      "label": "GPU Tasks",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'GPU-second (serverless)'",
+      "attribution": "exact",
+      "products": [
+        "modal"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gpu-second"
+      ],
+      "salt": "10660d9cf404aaac5218dca82c89e434"
+    },
+    {
+      "id": "internet-egress--data-transfer-out",
+      "label": "Data Transfer Out",
+      "sumo": "DataTransfer",
+      "content": "Word on the pricing page for the meter 'Internet egress'",
+      "attribution": "exact",
+      "products": [
+        "modal"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:internet-egress"
+      ],
+      "salt": "9dbe0513a495287329e3061083a20a2b"
+    },
+    {
+      "id": "vcpu-hour-allocated--cpu",
+      "label": "CPU",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'vCPU-hour, allocated'",
+      "attribution": "exact",
+      "products": [
+        "modal"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:vcpu-hour-allocated"
+      ],
+      "salt": "e884bf3cc3df898d20f89472b9529805"
+    }
+  ]
+}

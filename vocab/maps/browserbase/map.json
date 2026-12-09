@@ -1,0 +1,53 @@
+{
+  "owner": "browserbase",
+  "nodes": [
+    {
+      "id": "browser-time--browser-hour",
+      "label": "browser hour",
+      "sumo": "TimeDuration",
+      "content": "Word on the pricing page for the meter 'Browser time'",
+      "attribution": "exact",
+      "products": [
+        "browserbase"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:browser-time"
+      ],
+      "salt": "b89e8717c8fc870df854a2865986194d"
+    },
+    {
+      "id": "proxy-traffic--gb-of-proxies",
+      "label": "GB of proxies",
+      "sumo": "DataTransfer",
+      "content": "Word on the pricing page for the meter 'Proxy traffic'",
+      "attribution": "group",
+      "products": [
+        "browserbase"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:proxy-traffic"
+      ],
+      "salt": "3c1f0a5cdf97091ad6edeef173517ead"
+    },
+    {
+      "id": "proxy-traffic--proxy-gb",
+      "label": "proxy GB",
+      "sumo": "DataTransfer",
+      "content": "Word on the pricing page for the meter 'Proxy traffic'",
+      "attribution": "group",
+      "products": [
+        "browserbase"
+      ],
+      "layer": "L5",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:proxy-traffic"
+      ],
+      "salt": "6e6863cebf14d79cca79a53f25437ca9"
+    }
+  ]
+}

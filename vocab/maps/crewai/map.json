@@ -1,0 +1,21 @@
+{
+  "owner": "crewai",
+  "nodes": [
+    {
+      "id": "workflow-run--workflow-execution",
+      "label": "workflow execution",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Workflow run'",
+      "attribution": "exact",
+      "products": [
+        "crewai-amp"
+      ],
+      "layer": "L6",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:workflow-run"
+      ],
+      "salt": "82d95f572954d4cb39f7048bd1a29037"
+    }
+  ]
+}

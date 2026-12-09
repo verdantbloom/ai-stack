@@ -1,0 +1,37 @@
+{
+  "owner": "anysphere",
+  "nodes": [
+    {
+      "id": "per-token-surcharge--grok-build-token-rate",
+      "label": "Grok Build Token Rate",
+      "sumo": "InformationMeasure",
+      "content": "Word on the pricing page for the meter 'Per-token surcharge'",
+      "attribution": "exact",
+      "products": [
+        "cursor"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:per-token-surcharge"
+      ],
+      "salt": "beb0973af306b6cd6ad9aa5eff1845de"
+    },
+    {
+      "id": "usage-multiple--4x-15x-50x-plus",
+      "label": "4x / 15x / 50x Plus",
+      "sumo": "CurrencyMeasure",
+      "content": "Word on the pricing page for the meter 'Usage multiple'",
+      "attribution": "exact",
+      "products": [
+        "cursor"
+      ],
+      "layer": "L1",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:usage-multiple"
+      ],
+      "salt": "78c9050c13ad796fa71899f50e0ed60f"
+    }
+  ]
+}

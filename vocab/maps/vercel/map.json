@@ -1,0 +1,21 @@
+{
+  "owner": "vercel",
+  "nodes": [
+    {
+      "id": "gateway-request--per-1-000-requests",
+      "label": "per 1,000 requests",
+      "sumo": "ComputerProcess",
+      "content": "Word on the pricing page for the meter 'Gateway request'",
+      "attribution": "exact",
+      "products": [
+        "vercel-ai-sdk"
+      ],
+      "layer": "L3",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:gateway-request"
+      ],
+      "salt": "ed3599a548623d9104f308054989673f"
+    }
+  ]
+}

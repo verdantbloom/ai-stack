@@ -1,0 +1,101 @@
+{
+  "owner": "runpod",
+  "nodes": [
+    {
+      "id": "block-volume-gb-month--filesystem",
+      "label": "filesystem",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Block / volume GB-month'",
+      "attribution": "group",
+      "products": [
+        "runpod"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:block-volume-gb-month"
+      ],
+      "salt": "6d721bcb0941914c6fc6bb7f656c44e8"
+    },
+    {
+      "id": "block-volume-gb-month--network-volume",
+      "label": "network volume",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Block / volume GB-month'",
+      "attribution": "group",
+      "products": [
+        "runpod"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:block-volume-gb-month"
+      ],
+      "salt": "c6e01ec32c59d304bbf38a4e6937d4af"
+    },
+    {
+      "id": "block-volume-gb-month--volume-disk",
+      "label": "volume disk",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Block / volume GB-month'",
+      "attribution": "group",
+      "products": [
+        "runpod"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:block-volume-gb-month"
+      ],
+      "salt": "e834c14b2929a8d04e7cba209688cf5d"
+    },
+    {
+      "id": "block-volume-gb-month--volumes",
+      "label": "Volumes",
+      "sumo": "DigitalData",
+      "content": "Word on the pricing page for the meter 'Block / volume GB-month'",
+      "attribution": "group",
+      "products": [
+        "runpod"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:block-volume-gb-month"
+      ],
+      "salt": "a583bc6a04bff048b0eba458dc67a697"
+    },
+    {
+      "id": "capacity-reservation--instant-clusters",
+      "label": "Instant Clusters",
+      "sumo": "Contract",
+      "content": "Word on the pricing page for the meter 'Capacity reservation'",
+      "attribution": "exact",
+      "products": [
+        "runpod"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:capacity-reservation"
+      ],
+      "salt": "83e84487106e6d6ec199a8b311bbdbdd"
+    },
+    {
+      "id": "capacity-reservation--reserved-clusters",
+      "label": "Reserved Clusters",
+      "sumo": "Contract",
+      "content": "Word on the pricing page for the meter 'Capacity reservation'",
+      "attribution": "exact",
+      "products": [
+        "runpod"
+      ],
+      "layer": "L14",
+      "source": "meters-glossary.md",
+      "same_as": [
+        "ai-stack:capacity-reservation"
+      ],
+      "salt": "8eb7c2efa7eb433f3646c55c4472edde"
+    }
+  ]
+}
